@@ -1,12 +1,12 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Lightweight Polo - Grey",
-   "url": "https://canadaweathergear.com/products/627-8240-10",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_11ee44f1-b06d-45ed-8281-2a3166914817.jpg?v=1787339227",
+   "title": "Classic Sports Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/628-5230-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_50f49ec2-ca8c-46bb-8b4a-9bbdcbb1192a.jpg?v=1783512695",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
@@ -20,20 +20,17 @@
    "kind": "top"
   },
   {
-   "store": "Folk",
-   "title": "5 Pocket Trouser - Soft Grey Denim",
-   "url": "https://folkclothing.com/products/5-pocket-trouser-soft-grey-denim",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/SS25Flats2-217.jpg?v=1763391334",
-   "price_cad": 90.0,
-   "was_cad": 261.0,
-   "off_pct": 66,
+   "store": "Everlane",
+   "title": "'90s Baggy Cargo Pant | Washed Black",
+   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419",
+   "price_cad": 41.4,
+   "was_cad": 204.24,
+   "off_pct": 80,
    "sizes": [
-    "28",
-    "30",
     "32",
-    "34",
-    "36",
-    "38"
+    "33",
+    "34"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -49,7 +46,6 @@
    "sizes": [
     "10",
     "11",
-    "7",
     "9"
    ],
    "final_sale": false,
@@ -57,17 +53,15 @@
   },
   {
    "store": "Folk",
-   "title": "Luke Overshirt - Dark Khaki",
-   "url": "https://folkclothing.com/products/folk-luke-overshirt-dark-khaki",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-luke-overshirt-dark-khaki-1973.jpg?v=1793806487",
+   "title": "Hayley Vest - Soft Khaki",
+   "url": "https://folkclothing.com/products/folk-hayley-vest-soft-khaki",
+   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-hayley-vest-soft-khaki-423.jpg?v=1793707675",
    "price_cad": 54.0,
    "was_cad": 324.0,
    "off_pct": 83,
    "sizes": [
     "L",
-    "M",
-    "S",
-    "XL"
+    "M"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -76,37 +70,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "5 Pocket Trouser - Soft Grey Denim",
+   "'90s Baggy Cargo Pant | Washed Black",
    "Men's Leather Loafer in Black",
-   "Luke Overshirt - Dark Khaki"
+   "Hayley Vest - Soft Khaki"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "5 Pocket Trouser - Soft Grey Denim",
+   "'90s Baggy Cargo Pant | Washed Black",
    "Men's Leather Loafer in Black",
-   "Jerry Overshirt - Black Marl"
+   "Hayley Vest - Soft Khaki"
   ],
   [
    "Striped Polo Shirt - Green",
-   "5 Pocket Trouser - Soft Grey Denim",
+   "'90s Baggy Cargo Pant | Washed Black",
    "Men's Leather Loafer in Black",
-   "Jerry Overshirt - Black Marl"
+   "Hayley Vest - Soft Khaki"
   ]
  ],
- "total_cad": 478.0,
- "was_total_cad": 1445.0,
- "saved_cad": 967.0,
- "note": "Colors: black + grey + tan.",
+ "total_cad": 429.4,
+ "was_total_cad": 1388.24,
+ "saved_cad": 958.84,
+ "note": "Colors: black + tan.",
  "history": [
-  {
-   "date": "2026-11-23",
-   "urls": [
-    "https://canadaweathergear.com/products/658-0603-01",
-    "https://folkclothing.com/products/5-pocket-trouser-soft-grey-denim",
-    "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
-    "https://folkclothing.com/products/folk-hayley-vest-soft-khaki"
-   ]
-  },
   {
    "date": "2026-11-24",
    "urls": [
@@ -150,6 +135,15 @@
     "https://folkclothing.com/products/5-pocket-trouser-soft-grey-denim",
     "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
     "https://folkclothing.com/products/folk-luke-overshirt-dark-khaki"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5230-01",
+    "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
+    "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
+    "https://folkclothing.com/products/folk-hayley-vest-soft-khaki"
    ]
   }
  ]
