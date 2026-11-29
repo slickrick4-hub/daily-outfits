@@ -21,7 +21,7 @@ SKIP_REGEX = (r"\b(hat|cap|beanie|scarf|tote|belt|wallet|bandana|patch|sock|glov
               # summer-only shirts
               r"|camp collar|summerweight|hawaiian|\baloha\b")
 # open summer shoes; checked before the shoe words, since "sandal" would otherwise make it a shoe
-SUMMER_SHOES = re.compile(r"sandal|\bslides?\b|flip.?flop|huarache|espadrille|\bclogs?\b|\bthong\b|slipper")   # and house slippers
+SUMMER_SHOES = re.compile(r"sandal|\bslides?\b|flip.?flop|huarache|espadrille|\bclogs?\b|\bthong\b|slipper|\bmules?\b")   # and house slippers
 SHOES = ["loafer", "derby", "derbies", "oxfords", "wingtip", "boot", "sneaker", "trainer", "shoe",
          "chelsea", "monk", "brogue", "sandal", "driver", "slipper"]
 OUTER = ["jacket", "coat", "vest", "overshirt", "bomber", "shacket", "anorak", "blazer", "sportcoat", "parka"]
@@ -46,6 +46,10 @@ try:   # stores marked "mens_only" in stores.json sell (almost) only menswear an
 except Exception:
     MENS_ONLY = set()
 WOMEN_RX = re.compile(r"\b(wom[ae]n|wom[ae]ns|wom[ae]n's|wom[ae]n\u2019s|female|ladies|girls?)\b")
+DEPT_RX = re.compile(r"\b(dep|dept|department|gender|category)\s*:?\s*(girls?|boys?|kids?|youth|women|womens)\b")
+# the same in the languages of European stores (Scuffers tags its women's line "mujer" and "chica");
+# a piece also tagged "unisex" is sold to both, so it stays
+WOMEN_OTHER_RX = re.compile(r"\b(mujer|mujeres|chicas?|femmes?|donna|damen|dames|mulher)\b")
 # kids' sizes ("Boys' chino", "Youth dress shirt"); "Cow Boy" is a shirt name, not a size range
 KIDS_RX = re.compile(r"\b(kids?|(?<!cow )boys?|youth|toddlers?|baby|infants?|junior)\b")
 MEN_RX = re.compile(r"\b(men|mens|men's|men\u2019s|male|menswear|unisex)\b")
@@ -54,9 +58,15 @@ MEN_RX = re.compile(r"\b(men|mens|men's|men\u2019s|male|menswear|unisex)\b")
 def is_mens(item):
     title = (item.get("title") or "").lower()
     labels = " | ".join(tag_list(item) + [(item.get("type") or "").lower()])
-    if "women" in title or WOMEN_RX.search(labels) or KIDS_RX.search(title):
+    # the same labels with _ and - as spaces, so "gender_mens" and "dep_girls" read as words
+    words = re.sub(r"[_-]", " ", labels)
+    if "women" in title or WOMEN_RX.search(title) or WOMEN_RX.search(labels) or KIDS_RX.search(title):
         return False
-    if MEN_RX.search(title) or MEN_RX.search(labels):
+    if DEPT_RX.search(words):                      # a department tag for girls, boys or kids
+        return False
+    if WOMEN_OTHER_RX.search(labels) and "unisex" not in labels:
+        return False
+    if MEN_RX.search(title) or MEN_RX.search(words):
         return True
     return item.get("store") in MENS_ONLY
 
@@ -65,8 +75,11 @@ def kind_of(item):
     text = ((item.get("title") or "") + " " + (item.get("type") or "")).lower()
     if SUMMER_SHOES.search((item.get("title") or "").lower()):   # title only: some stores file sneakers under "Sneakers & Sandals"
         return None
-    if any(w in text for w in SHOES):
-        return "shoes"
+    if re.search(r"polishing cloth|shoe polish|\bdauber|shoe horn|shoe trees?|insoles?|shoe care", text):
+        return None                                              # shoe-care kit, not clothing
+    if any(w in text.replace("bootcut", "") for w in SHOES):   # "Bootcut" jeans are not boots
+        # boot liners and lace packs are accessories, not shoes
+        return None if re.search(r"\bliners?\b|lace package|\blaces\b", text) else "shoes"
     if any(w in text for w in SKIP_WORDS) or re.search(SKIP_REGEX, text):
         return None
     # layers: whole words only ("Wax Coated" jeans), and not the colour "Trench Coat Khaki"

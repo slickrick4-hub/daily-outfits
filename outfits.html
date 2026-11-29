@@ -129,11 +129,24 @@ function read(){return{tops:$('tops').value,waist:$('waist').value.trim(),shoe:$
 function save(){try{localStorage.setItem('profile',JSON.stringify(read()))}catch(e){}}
 const nums=s=>String(s).split(/[,\s]+/).map(Number).filter(n=>n>0);
 const hasPref=(i,p)=>i.kind==='shoes'?nums(p.shoe).length>0:i.kind==='bottom'?nums(p.waist).length>0:list(p.tops).length>0;
+// top sizes as stores write them ("LARGE", "Lg", "X-Small", "S MEN/M WOMEN", "39 (M)") → XS S M L XL XXL XXXL
+const TOPW={XSMALL:'XS',EXTRASMALL:'XS',XS:'XS',SMALL:'S',SM:'S',S:'S',MEDIUM:'M',MED:'M',MD:'M',M:'M',LARGE:'L',LG:'L',L:'L',
+  XLARGE:'XL',EXTRALARGE:'XL',XL:'XL',XXLARGE:'XXL','2XL':'XXL',XXL:'XXL','3XL':'XXXL',XXXL:'XXXL'};
+const normTop=s=>{s=String(s).toUpperCase();const pm=/\(([^)]+)\)/.exec(s);if(pm)s=pm[1];
+  s=s.split(' - ')[0].split(/ MEN\b|\//)[0].replace(/[\s-]/g,'');return TOPW[s]||s};
+// stores outside North America that number trousers in European sizes (only those with sizes of 44 and up,
+// and never an odd number): their "32" or "34" is not a waist in inches, so it never matches yours
+let EUBOT=new Set();
+function findEuBottoms(){const st={};CAT.forEach(i=>{if(i.kind!=='bottom'||['US','CA'].includes(REG[i.store]))return;const o=st[i.store]||(st[i.store]={hi:0,odd:false});
+  (i.sizes||[]).forEach(s=>{if(/^\d{2}$/.test(String(s).trim())){const n=+s;o.hi=Math.max(o.hi,n);if(n%2)o.odd=true}})});
+  EUBOT=new Set(Object.keys(st).filter(s=>st[s].hi>=44&&!st[s].odd))}
 function mySizes(i,p){if(i.sizes_unknown)return['?'];const ss=(i.sizes||[]).map(String);
   if(!hasPref(i,p))return ss;                       // no size given for this kind: any size in stock is fine
-  if(i.kind==='shoes')return ss.filter(s=>{const m=/^(?:US\s*)?(\d{1,2}(?:\.\d)?)/i.exec(s);return m&&nums(p.shoe).some(v=>Math.abs(+m[1]-v)<.01)});
-  if(i.kind==='bottom')return ss.filter(s=>{const m=/^(\d{2})(?:\s*[\/x-]\s*(\d{2}))?$/i.exec(s.trim());return m&&nums(p.waist).includes(+m[1])});
-  const want=list(p.tops).map(x=>x.toUpperCase());return ss.filter(s=>want.includes(s.split(' - ')[0].trim().toUpperCase()))}
+  // shoes: US sizes, or European ones (36 and up) converted to US men's (EU 43 ≈ US 10)
+  if(i.kind==='shoes')return ss.filter(s=>{const m=/^(?:US\s*|EU\s*)?(\d{1,2}(?:\.\d)?)/i.exec(s);if(!m)return false;const n=+m[1],us=n>=36?n-33:n;
+    return nums(p.shoe).some(v=>Math.abs(us-v)<(n>=36?.6:.01))});
+  if(i.kind==='bottom'){if(EUBOT.has(i.store))return[];return ss.filter(s=>{const m=/^(\d{2})(?:\s*[\/x-]\s*(\d{2}))?$/i.exec(s.trim());return m&&nums(p.waist).includes(+m[1])})}
+  const want=list(p.tops).map(normTop);return ss.filter(s=>want.includes(normTop(s)))}
 const DARK=['black','navy','grey'];
 // how well two colour families sit together in menswear (+2 classic pairing … -2 clash)
 const CP={white:{black:1,grey:1,navy:2,blue:1,brown:1,tan:1,green:1,red:1,bright:0},
@@ -298,7 +311,7 @@ function learnFrom(x,r){const L=ensureST(),g=x.kind==='bottom'?'bottom':'top',co
 function followUp(ask){if(!ask)return;const L=ST.learn;
   if(ask[0]==='colour'){L.asked['c:'+ask[1]]=1;if(confirm('You’ve passed on '+ask[1]+' pieces twice. Hide all '+ask[1]+' pieces from now on? (You can change this in the style quiz.)')){ST.never=[...new Set([...(ST.never||[]),ask[1]])];save();renderStyle();run(false);toast('Hiding '+ask[1]+' pieces')}else save()}
   else{L.asked['b:'+ask[1]]=1;if(confirm('You’ve passed on '+ask[1].trim()+' twice. Stop showing this store? (You can turn it back on under Advanced.)')){OFF.add(ask[1]);save();chips();run(false);toast('Stopped showing '+ask[1].trim())}else save()}}
-function scoreItem(i,p,shuffle){return i.off_pct/20+sty(i)+2*hit(txt(i),list(p.like))+.5*wsum(i)-(i.final_sale?1:0)+(LIKED.has(i.url)?2:0)+(shuffle?Math.random()*4:0)}
+function scoreItem(i,p,shuffle){return(i.sizes_unknown&&hasPref(i,p)?-1.5:0)+i.off_pct/20+sty(i)+2*hit(txt(i),list(p.like))+.5*wsum(i)-(i.final_sale?1:0)+(LIKED.has(i.url)?2:0)+(shuffle?Math.random()*4:0)}
 
 // ---- outfit formulas: proven combinations, filled with today's sale pieces ----
 // each slot: k = kind, rx = words the name must contain (all of them, if a list), c = colours allowed,
@@ -369,9 +382,11 @@ function formulaCombos(ok,p){const res=[],want=ST&&ST.vibes&&ST.vibes.length?ST.
         const parts=[t,b,s,o].filter(Boolean),cost=sum(parts,'price_cad');if(cost>p.budget)continue;
         res.push([mean(parts.map(x=>x._s))+coh(parts)+cb(parts)+fz(parts)+2+pref,parts,f])}}}
   return res.sort((a,b)=>b[0]-a[0])}
+// a second guard for women's and girls' pieces whose store files them as men's (the daily filter is the first)
+const WOMENS=/\b(girls?|women'?s?|womens|ladies)\b/i;
 function build(items,p,shuffle){
   const likeW=list(p.like),avoidW=list(p.avoid);
-  const ok=items.filter(i=>!i.lowres&&!OFF.has(i.store)&&!(p.near&&FAR[REG[i.store]])&&!BANNED.has(i.url)&&i.price_cad<=p.budget&&mySizes(i,p).length&&hit(txt(i),avoidW)===0&&!never(i));
+  const ok=items.filter(i=>!i.lowres&&!WOMENS.test(i.title)&&!OFF.has(i.store)&&!(p.near&&FAR[REG[i.store]])&&!BANNED.has(i.url)&&i.price_cad<=p.budget&&mySizes(i,p).length&&hit(txt(i),avoidW)===0&&!never(i));
   ok.forEach(i=>{i._s=scoreItem(i,p,shuffle)});POOL=ok;
   // best n pieces of a kind, plus up to 8 more from big retailers (no size data) so they can compete
   // (at most 2 colour versions of the same product, so a few products can't fill the whole pool)
@@ -423,12 +438,14 @@ function build(items,p,shuffle){
   const form=only?[]:formulaCombos(POOL,p);
   // about one outfit in five is built around a piece you loved
   const lov=LIKED.size&&!only?all.filter(c=>c[1].some(x=>LIKED.has(x.url))):[];
+  // with your sizes set, stores that don't list sizes get every 8th slot instead of every 4th
+  const sized=list(p.tops).length>0||nums(p.waist).length>0||nums(p.shoe).length>0;
   let ib=0,im=0,ip=0,iF=0,il=0;
   const next=(L,i)=>{while(i<L.length&&!add(L[i][1],L[i][2]))i++;return i<L.length?i+1:-1};
   while(out.length<60){
     const k=out.length%4;
     if(out.length%5===1&&il>=0){il=next(lov,il);if(il>=0)continue}
-    if(k===3&&ib>=0){ib=next(big,ib);if(ib>=0)continue}
+    if(k===3&&ib>=0&&(!sized||out.length%8===3)){ib=next(big,ib);if(ib>=0)continue}
     if((k===2||(k===0&&!OWN.length))&&iF>=0){iF=next(form,iF);if(iF>=0)continue}
     if(k===0&&im>=0){im=next(mine,im);if(im>=0)continue}
     if(ip>=0){ip=next(plain,ip);if(ip>=0)continue}
@@ -539,7 +556,7 @@ function preview(){let all=[],o=[];try{all=build(CAT,Object.assign({},read(),{sh
   $('p_fit').onclick=()=>$('welcome').scrollIntoView({behavior:'smooth',block:'start'})}
 show(load());updBan();renderStyle();renderOwn();
 $('onlymine').onchange=()=>run(false);
-fetch('data/catalog.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{CAT=c.items;REG=c.stores||{};chips();
+fetch('data/catalog.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{CAT=c.items;REG=c.stores||{};findEuBottoms();chips();
   $('meta').textContent=CAT.length.toLocaleString('en-CA')+' men’s sale items, updated '+new Date(c.generated_at).toLocaleDateString(undefined,{month:'long',day:'numeric'});
   if(SAVED){$('setup').open=false;run(false)}else welcome()
 }).catch(()=>{$('meta').textContent='Couldn’t load the catalog. Open this page from your GitHub Pages address, not as a file on your computer.'});
