@@ -66,7 +66,7 @@
 <script>
 const $=id=>document.getElementById(id);
 // neutral starting point for new visitors: no sizes means "any size", no words, shoes off
-const DEF={tops:'',waist:'',shoe:'',budget:250,like:'',avoid:'',shoes:false,onlymine:false,near:false};
+const DEF={tops:'',waist:'',shoe:'',budget:250,like:'',avoid:'',shoes:true,onlymine:false,near:false};
 const IMG=u=>/cdn\.shopify\.com|\/cdn\/shop\//.test(u||'')&&!/[?&]width=/.test(u)?u+(u.includes('?')?'&':'?')+'width=600':u;  // phone-sized Shopify photos
 // where stores ship from (catalog "stores"), for the overseas note and the Canada/US-only option
 let REG={};const FAR={UK:'the UK',EU:'Europe',JP:'Japan',AU:'Australia',NZ:'New Zealand'};
@@ -185,7 +185,7 @@ function formal(i){const t=i.title.toLowerCase(),k=i.kind;
   return /\btee\b|hoodie|sweatshirt|henley|tank/.test(t)?1:/oxford|button|chambray|poplin|dress shirt/.test(t)?3.5:/polo/.test(t)?3:2.5}
 // ---- what can go under which layer ----
 // layer types, checked in this order (a "quilted overshirt" is an overshirt, a "down parka" a puffer)
-const LAYER_T=[['blazer',/blazer|sport ?coat|suit jacket/],['over',/overshirt|shirt jacket|shacket|chore|utility shirt/],
+const LAYER_T=[['blazer',/blazer|sport ?coat|suit jacket/],['over',/overshirt|shirt.?jac|shacket|chore|utility shirt|\bcpo\b|work ?shirt|\bshirts?\b/],
   ['vest',/\bvest\b|gilet/],['denim',/trucker|denim jacket|jean jacket/],['puff',/puffer|\bdown\b|quilted|padded|insulated|parka/],
   ['coat',/overcoat|top ?coat|peacoat|car ?coat|trench|wool coat|\bcoat\b/],['sport',/bomber|varsity|track jacket|coach|windbreaker|anorak|fleece|hood|shell|rain/]];
 const layerType=o=>{const t=o.title.toLowerCase();for(const[k,r]of LAYER_T)if(r.test(t))return k;return 'jacket'};
@@ -197,7 +197,7 @@ function topType(i){const t=(i.title||i.name||'').toLowerCase();
   if(/\btee\b|t-shirt|tshirt/.test(t))return i.ptype==='graphic'||/graphic|logo|print/.test(t)?'graphic':'tee';
   if(/polo/.test(t)&&!/rugby/.test(t))return 'polo';
   if(/sweater|knit|crew|cardigan|cashmere|merino|turtleneck|mock|quarter|half.?zip|q-?zip|rugby|pullover/.test(t))return 'knit';
-  if(/henley|long.?sleeve|waffle|thermal/.test(t))return 'henley';
+  if(/henley|waffle|thermal/.test(t)||(/long.?sleeve/.test(t)&&!/\bshirt\b/.test(t)))return 'henley';   // a "Long Sleeve Shirt" is a shirt
   if(/flannel|chamois|corduroy|cord shirt|twill shirt|work shirt|western|overshirt/.test(t))return 'flannel';
   if(/dress shirt|tailored|poplin|formal|tuxedo/.test(t))return 'dress';
   if(/shirt|oxford|button|chambray|popover/.test(t))return 'shirt';
@@ -384,6 +384,8 @@ function formulaCombos(ok,p){const res=[],want=ST&&ST.vibes&&ST.vibes.length?ST.
   return res.sort((a,b)=>b[0]-a[0])}
 // a second guard for women's and girls' pieces whose store files them as men's (the daily filter is the first)
 const WOMENS=/\b(girls?|women'?s?|womens|ladies)\b/i;
+// November to March: more outfits get a jacket or coat (about two in three instead of one in three)
+const WINTER=[10,11,0,1,2].includes(new Date().getMonth()),LAY=WINTER?[2,3]:[1,3];
 function build(items,p,shuffle){
   const likeW=list(p.like),avoidW=list(p.avoid);
   const ok=items.filter(i=>!i.lowres&&!WOMENS.test(i.title)&&!OFF.has(i.store)&&!(p.near&&FAR[REG[i.store]])&&!BANNED.has(i.url)&&i.price_cad<=p.budget&&mySizes(i,p).length&&hit(txt(i),avoidW)===0&&!never(i));
@@ -402,15 +404,15 @@ function build(items,p,shuffle){
   const nOwn=a=>a.filter(x=>x.owned).length;
   // pieces you loved that are still on sale always join the pool (they may score below the cut)
   const loved=(a,k)=>{const have=new Set(a);ok.forEach(i=>{if(i.kind===k&&LIKED.has(i.url)&&!have.has(i))a.push(i)});return a};
-  const tops=loved(pick('top',60),'top').concat(own('top')),bots=loved(pick('bottom',40),'bottom').concat(own('bottom')),shoes=p.shoes?loved(pick('shoes',30),'shoes').concat(own('shoes')):[],lay=loved(pick('outerwear',20),'outerwear').concat(own('outerwear')),base=[];
+  const tops=loved(pick('top',60),'top').concat(own('top')),bots=loved(pick('bottom',40),'bottom').concat(own('bottom')),shoes=p.shoes?loved(pick('shoes',30),'shoes').concat(own('shoes')):[],lay=loved(pick('outerwear',WINTER?40:20),'outerwear').concat(own('outerwear')),base=[];
   for(const t of tops)for(const b of bots)for(const s of(shoes.length?shoes:[null])){
     const parts=[t,b].concat(s?[s]:[]),cost=sum(parts,'price_cad');if(cost>p.budget)continue;
     const no=nOwn(parts);if(no>2||no===parts.length)continue;   // at most 2 of yours, always something to buy
     base.push([mean(parts.map(x=>x._s))+coh(parts)+cb(parts)+fz(parts),parts,cost])}
   base.sort((a,b)=>b[0]-a[0]);
   const combos=base.map(x=>[x[0],x[1]]);
-  for(const[,parts,cost]of base.slice(0,500)){
-    for(const o of lay)if(cost+o.price_cad<=p.budget&&canLayer(parts[0],o)){const f=parts.concat([o]);if(nOwn(f)>2)continue;combos.push([mean(f.map(x=>x._s))+coh(f)+cb(f)+fz(f)+.3,f])}}
+  for(const[,parts,cost]of base.slice(0,WINTER?1500:500)){
+    for(const o of lay)if(cost+o.price_cad<=p.budget&&canLayer(parts[0],o)){const f=parts.concat([o]);if(nOwn(f)>2)continue;combos.push([mean(f.map(x=>x._s))+coh(f)+cb(f)+fz(f)+(WINTER?.8:.3),f])}}
   combos.sort((a,b)=>b[0]-a[0]);
   const only=p.onlymine&&OWN.length>0,CO=only?60:20;  // CO: outfits allowed per owned piece (about a third)
   const out=[],uT={},uB={},uS={},uL={},uO={},uF={},uSt={},seen={};let nl=0,CB=2,CS=3;  // CB/CS: outfits allowed per bottom / per shoe
@@ -421,7 +423,7 @@ function build(items,p,shuffle){
   const add=(parts,f)=>{if(f&&(uF[f.id]||0)>=FCAP)return false;const t=parts[0],b=parts[1],s=parts.find(x=>x.kind==='shoes'),o=parts.find(x=>x.kind==='outerwear'),mine=parts.filter(x=>x.owned);
     const ft=FAM(t),fb=FAM(b),fs=s?FAM(s):'',fo=o?FAM(o):'',key=ft+'|'+fb+'|'+fs+'|'+fo;
     // the per-piece limits apply to sale pieces; your own pieces have their own limit (CO)
-    if(seen[key]||mine.some(x=>(uO[x.url]||0)>=CO)||(!t.owned&&uT[ft])||(!b.owned&&(uB[fb]||0)>=CB)||(s&&!s.owned&&(uS[fs]||0)>=CS)||(o&&((!o.owned&&(uL[fo]||0)>=2)||(!f&&nl*3>out.length+3))))return false;
+    if(seen[key]||mine.some(x=>(uO[x.url]||0)>=CO)||(!t.owned&&uT[ft])||(!b.owned&&(uB[fb]||0)>=CB)||(s&&!s.owned&&(uS[fs]||0)>=CS)||(o&&((!o.owned&&(uL[fo]||0)>=2)||(!f&&nl*LAY[1]>out.length*LAY[0]+3))))return false;
     if(coh(parts)+cb(parts)<MINQ)return false;
     const per=[...new Set(parts.filter(x=>!x.owned).map(x=>x.store))];
     if(per.some(s=>(uSt[s]||0)>=capOf(s)))return false;
@@ -438,13 +440,16 @@ function build(items,p,shuffle){
   const form=only?[]:formulaCombos(POOL,p);
   // about one outfit in five is built around a piece you loved
   const lov=LIKED.size&&!only?all.filter(c=>c[1].some(x=>LIKED.has(x.url))):[];
+  // in winter, one slot in four goes to the best outfit with a jacket or coat
+  const lyr=WINTER?all.filter(c=>c[1].some(x=>x.kind==='outerwear')):[];
   // with your sizes set, stores that don't list sizes get every 8th slot instead of every 4th
   const sized=list(p.tops).length>0||nums(p.waist).length>0||nums(p.shoe).length>0;
-  let ib=0,im=0,ip=0,iF=0,il=0;
+  let ib=0,im=0,ip=0,iF=0,il=0,iy=0;
   const next=(L,i)=>{while(i<L.length&&!add(L[i][1],L[i][2]))i++;return i<L.length?i+1:-1};
   while(out.length<60){
     const k=out.length%4;
     if(out.length%5===1&&il>=0){il=next(lov,il);if(il>=0)continue}
+    if(k===1&&iy>=0){iy=next(lyr,iy);if(iy>=0)continue}
     if(k===3&&ib>=0&&(!sized||out.length%8===3)){ib=next(big,ib);if(ib>=0)continue}
     if((k===2||(k===0&&!OWN.length))&&iF>=0){iF=next(form,iF);if(iF>=0)continue}
     if(k===0&&im>=0){im=next(mine,im);if(im>=0)continue}
@@ -457,7 +462,7 @@ function build(items,p,shuffle){
   // short feed: first let stores appear more often, then (and the store limit is lifted,
   // for visitors who turned most stores off) let bottoms and shoes repeat more too
   if(out.length<60){SC=18;let i=0;while(out.length<60&&i>=0)i=next(all,i)}
-  if(out.length<36){CB=5;CS=9;SC=1e9;MINQ=-1e9;let i=0;while(out.length<60&&i>=0)i=next(all,i)}
+  if(out.length<36){CB=5;CS=9;SC=1e9;MINQ=.5;let i=0;while(out.length<60&&i>=0)i=next(all,i)}
   return spread(out)}
 // reorder so the next outfit shares no store with the one before, looking a few places ahead to keep the best first
 function spread(out){const left=out.slice(),res=[];

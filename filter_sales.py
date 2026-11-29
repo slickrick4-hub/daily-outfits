@@ -25,7 +25,7 @@ SUMMER_SHOES = re.compile(r"sandal|\bslides?\b|flip.?flop|huarache|espadrille|\b
 SHOES = ["loafer", "derby", "derbies", "oxfords", "wingtip", "boot", "sneaker", "trainer", "shoe",
          "chelsea", "monk", "brogue", "sandal", "driver", "slipper"]
 OUTER = ["jacket", "coat", "vest", "overshirt", "bomber", "shacket", "anorak", "blazer", "sportcoat", "parka"]
-OUTER_RX = re.compile(r"\b(" + "|".join(OUTER) + r"|overcoat|topcoat|raincoat|peacoat|carcoat|puffer|gilet|veste)s?\b(?!\s*pant)")
+OUTER_RX = re.compile(r"\b(" + "|".join(OUTER) + r"|overcoat|topcoat|raincoat|peacoat|carcoat|puffer|gilet|veste|cpo|shirt[ -]?jac(?:ket)?)s?\b(?!\s*pant)")
 BOTTOM = ["pant", "trouser", "jean", "chino", "cargo", "slack"]
 # fabric words that usually mean trousers, but only when the title doesn't name a top ("Denim Shirt" is a shirt)
 BOTTOM_FABRIC = ["denim", "selvedge", "selvage", "corduroy"]
