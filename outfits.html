@@ -140,11 +140,16 @@ let EUBOT=new Set();
 function findEuBottoms(){const st={};CAT.forEach(i=>{if(i.kind!=='bottom'||['US','CA'].includes(REG[i.store]))return;const o=st[i.store]||(st[i.store]={hi:0,odd:false});
   (i.sizes||[]).forEach(s=>{if(/^\d{2}$/.test(String(s).trim())){const n=+s;o.hi=Math.max(o.hi,n);if(n%2)o.odd=true}})});
   EUBOT=new Set(Object.keys(st).filter(s=>st[s].hi>=44&&!st[s].odd))}
+// a shoe size as a US men's size: [size, approximate?]. Reads "10", "US 10", "UK10 / EU44 / US11" (the US part),
+// "EU 43" or a bare 43 (EU 43 ≈ US 10) and "UK 9" (≈ US 10); women's sizes ("USW") are ignored
+function shoeUS(s){s=String(s).toUpperCase();let m=/\bUS\s*M?\s*(\d{1,2}(?:\.5)?)\b(?!\s*W)/.exec(s.replace(/USW\s*[\d.]+/g,''));if(m)return[+m[1],false];
+  m=/^(?:EU\s*)?(\d{2}(?:\.5)?)/.exec(s);if(m&&+m[1]>=36)return[+m[1]-33,true];
+  m=/^UK\s*(\d{1,2}(?:\.5)?)/.exec(s);if(m)return[+m[1]+1,true];
+  m=/^(?:M\s*)?(\d{1,2}(?:\.5)?)/.exec(s);return m?[+m[1],false]:null}
 function mySizes(i,p){if(i.sizes_unknown)return['?'];const ss=(i.sizes||[]).map(String);
   if(!hasPref(i,p))return ss;                       // no size given for this kind: any size in stock is fine
   // shoes: US sizes, or European ones (36 and up) converted to US men's (EU 43 ≈ US 10)
-  if(i.kind==='shoes')return ss.filter(s=>{const m=/^(?:US\s*|EU\s*)?(\d{1,2}(?:\.\d)?)/i.exec(s);if(!m)return false;const n=+m[1],us=n>=36?n-33:n;
-    return nums(p.shoe).some(v=>Math.abs(us-v)<(n>=36?.6:.01))});
+  if(i.kind==='shoes')return ss.filter(s=>{const u=shoeUS(s);return u&&nums(p.shoe).some(v=>Math.abs(u[0]-v)<(u[1]?.6:.01))});
   if(i.kind==='bottom'){if(EUBOT.has(i.store))return[];return ss.filter(s=>{const m=/^(\d{2})(?:\s*[\/x-]\s*(\d{2}))?$/i.exec(s.trim());return m&&nums(p.waist).includes(+m[1])})}
   const want=list(p.tops).map(normTop);return ss.filter(s=>want.includes(normTop(s)))}
 const DARK=['black','navy','grey'];
@@ -473,7 +478,15 @@ const getSaved=()=>{try{return JSON.parse(localStorage.getItem('saved')||'[]')}c
 const getPieces=()=>{try{return JSON.parse(localStorage.getItem('pieces')||'{}')}catch(e){return{}}};
 const snap=x=>x.owned?{owned:true,kind:x.kind,store:'Yours',title:x.name,url:x.url,image:x.image,price_cad:0,was_cad:0}:({kind:x.kind,store:x.store,title:x.title,url:x.url,image:x.image,price_cad:x.price_cad,was_cad:x.was_cad});
 const okey=parts=>parts.map(x=>x.url).sort().join('|');
-const sizeNote=x=>x.sizes_unknown?'Sizes not listed here: check the retailer’s page':(hasPref(x,CUR)?(x.sizes_verified===false?'Your size is listed (stock not confirmed): ':'Your size in stock: '):(x.sizes_verified===false?'Sizes listed: ':'Sizes in stock: '))+mySizes(x,CUR).slice(0,12).join(', ');
+// sizes as shown on a card: tops in one style ("Medium" → M), European shoe sizes with their US size
+const showSize=(x,s)=>{if(x.kind==='shoes'){const u=shoeUS(s);return u?'US '+u[0]+(u[1]?' (approx.)':''):s}
+  return x.kind==='bottom'?s:normTop(s)};
+const ORDER=['XXS','XS','S','M','L','XL','XXL','XXXL'],sortKey=s=>{const n=parseFloat(String(s).replace(/^US\s*/,''));return isNaN(n)?(ORDER.indexOf(s)+1||99):n};
+const sizeNote=x=>{if(x.sizes_unknown)return 'Sizes not listed here: check the retailer’s page';
+  const ss=[...new Set(mySizes(x,CUR).map(s=>showSize(x,s)))].sort((a,b)=>sortKey(a)-sortKey(b)).slice(0,12).join(', ');
+  if(hasPref(x,CUR))return(x.sizes_verified===false?'Your size is listed (stock not confirmed): ':'Your size in stock: ')+ss;
+  if(x.kind==='shoes')return 'Add your shoe size above to see only pairs that fit. In stock: '+ss;
+  return(x.sizes_verified===false?'Sizes listed: ':'Sizes in stock: ')+ss};
 const KO={top:0,bottom:1,shoes:2,outerwear:3};
 const SLOT={2:{top:[2,2,47,96,0],bottom:[51,2,47,96,0]},
 3:{top:[2,2,47,60,0],shoes:[2,64,47,34,0],outerwear:[2,64,47,34,0],bottom:[51,2,47,96,0]},
@@ -532,7 +545,10 @@ $('feed').onclick=e=>{const sv=e.target.closest('.sv');if(sv){const n=+sv.datase
   const li=b.closest('li'),pc=li&&li.querySelector('.pc');if(!pc)return;
   pc.innerHTML='<span class="why">Why not this one?</span>'+REASONS.map(([r,l])=>'<button type="button" class="pb rs" data-o="'+n+'" data-k="'+k+'" data-r="'+r+'">'+l+'</button>').join('')+
     '<button type="button" class="pb rs" data-o="'+n+'" data-k="'+k+'" data-r="cancel">Cancel</button>'};
-$('go').onclick=()=>run(false);$('quizgo').onclick=()=>{save();location.href='quiz.html'};$('share').onclick=()=>{const u=location.origin+location.pathname;try{navigator.clipboard.writeText(u);$('share').textContent='Link copied'}catch(e){prompt('Copy this link',u)}};$('more2').onclick=showMore;$('more').onclick=()=>{run(true);window.scrollTo(0,0)};
+$('go').onclick=()=>run(false);
+// changing your sizes, budget or the shoes/near options updates the outfits straight away (the panel stays open)
+['tops','waist','shoe','budget','withshoes','near'].forEach(id=>$(id).addEventListener('change',()=>{if(!$('welcome').hidden||!OUT.length)return;const o=$('setup').open;run(false);$('setup').open=o;toast('Outfits updated for your sizes')}));
+$('quizgo').onclick=()=>{save();location.href='quiz.html'};$('share').onclick=()=>{const u=location.origin+location.pathname;try{navigator.clipboard.writeText(u);$('share').textContent='Link copied'}catch(e){prompt('Copy this link',u)}};$('more2').onclick=showMore;$('more').onclick=()=>{run(true);window.scrollTo(0,0)};
 $('reset').onclick=()=>{if(!confirm('Reset your sizes, style and everything learned on this device? Your wardrobe and saved looks stay.'))return;try{localStorage.removeItem('profile')}catch(e){}W={};ST=null;HIST=[];SAVED=false;OFF=new Set();LIKED=new Set();BANNED=new Set();show(DEF);chips();updBan();renderStyle();
   OUT=[];$('feed').innerHTML='';$('count').textContent='';$('more').hidden=$('more2').hidden=true;welcome()};
 $('unban').onclick=()=>{BANNED=new Set();save();updBan();run(false)};
