@@ -1,17 +1,16 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Classic Sports Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/628-5230-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_50f49ec2-ca8c-46bb-8b4a-9bbdcbb1192a.jpg?v=1783512695",
+   "title": "Striped Sports Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/628-5232-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_00258d06-1c0e-4fe3-8ef9-3c1efdd9ff99.jpg?v=1783611821",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
-    "L",
     "M",
     "S",
     "XL"
@@ -20,48 +19,57 @@
    "kind": "top"
   },
   {
-   "store": "Everlane",
-   "title": "'90s Baggy Cargo Pant | Washed Black",
-   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
-   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419",
-   "price_cad": 41.4,
-   "was_cad": 204.24,
-   "off_pct": 80,
+   "store": "Arte Antwerp",
+   "title": "Striped Trousers - Navy",
+   "url": "https://arte-antwerp.com/products/striped-trousers-black",
+   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
+   "price_cad": 158.1,
+   "was_cad": 263.5,
+   "off_pct": 40,
    "sizes": [
     "32",
-    "33",
-    "34"
+    "36",
+    "40"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
-   "store": "Sunspel",
-   "title": "Men's Leather Loafer in Black",
-   "url": "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
-   "image": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mftw9488-bkaa-1.jpg?v=1751967434",
-   "price_cad": 324.0,
-   "was_cad": 810.0,
-   "off_pct": 60,
+   "store": "Taft",
+   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
+   "price_cad": 172.5,
+   "was_cad": 413.99,
+   "off_pct": 58,
    "sizes": [
     "10",
+    "10.5",
     "11",
-    "9"
+    "11.5",
+    "12",
+    "13",
+    "8",
+    "8.5",
+    "9",
+    "9.5"
    ],
    "final_sale": false,
    "kind": "shoes"
   },
   {
    "store": "Folk",
-   "title": "Hayley Vest - Soft Khaki",
-   "url": "https://folkclothing.com/products/folk-hayley-vest-soft-khaki",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-hayley-vest-soft-khaki-423.jpg?v=1793707675",
-   "price_cad": 54.0,
+   "title": "Jerry Overshirt - Black Marl",
+   "url": "https://folkclothing.com/products/folk-jerry-overshirt-black-marl",
+   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-jerry-overshirt-black-marl-960.jpg?v=1793711130",
+   "price_cad": 63.0,
    "was_cad": 324.0,
-   "off_pct": 83,
+   "off_pct": 81,
    "sizes": [
     "L",
-    "M"
+    "M",
+    "S",
+    "XL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -69,38 +77,29 @@
  ],
  "alternatives": [
   [
-   "Striped Sports Polo Shirt - Black",
-   "'90s Baggy Cargo Pant | Washed Black",
-   "Men's Leather Loafer in Black",
-   "Hayley Vest - Soft Khaki"
-  ],
-  [
    "Striped Sports Polo Shirt - Blue",
-   "'90s Baggy Cargo Pant | Washed Black",
-   "Men's Leather Loafer in Black",
-   "Hayley Vest - Soft Khaki"
+   "Striped Trousers - Navy",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Jerry Overshirt - Black Marl"
   ],
   [
    "Striped Polo Shirt - Green",
-   "'90s Baggy Cargo Pant | Washed Black",
-   "Men's Leather Loafer in Black",
-   "Hayley Vest - Soft Khaki"
+   "Striped Trousers - Navy",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Jerry Overshirt - Black Marl"
+  ],
+  [
+   "Camden T-Shirt - Navy Pocket Stripe",
+   "Striped Trousers - Navy",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Jerry Overshirt - Black Marl"
   ]
  ],
- "total_cad": 429.4,
- "was_total_cad": 1388.24,
- "saved_cad": 958.84,
- "note": "Colors: black + tan.",
+ "total_cad": 403.6,
+ "was_total_cad": 1051.49,
+ "saved_cad": 647.89,
+ "note": "Colors: black + brown + navy.",
  "history": [
-  {
-   "date": "2026-11-24",
-   "urls": [
-    "https://folkclothing.com/products/folk-native-striped-t-shirt-khaki-navy-ecru",
-    "https://everlane.com/products/mens-baggy-rigid-jean-mid-indigo",
-    "https://taftclothing.com/products/the-sterling-loafer-in-taupe-suede",
-    "https://universalworks.co.uk/products/universal-works-marine-gilet-in-indigo-hickory-stripe-denim"
-   ]
-  },
   {
    "date": "2026-11-25",
    "urls": [
@@ -144,6 +143,15 @@
     "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
     "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
     "https://folkclothing.com/products/folk-hayley-vest-soft-khaki"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5232-01",
+    "https://arte-antwerp.com/products/striped-trousers-black",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://folkclothing.com/products/folk-jerry-overshirt-black-marl"
    ]
   }
  ]
