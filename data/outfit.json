@@ -1,35 +1,33 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Striped Sports Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/628-5232-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_00258d06-1c0e-4fe3-8ef9-3c1efdd9ff99.jpg?v=1783611821",
-   "price_cad": 10.0,
-   "was_cad": 50.0,
-   "off_pct": 80,
+   "title": "1/4 Zip Striped Pullover Sweater - Black",
+   "url": "https://canadaweathergear.com/products/665-2902-02",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_8ae4d31b-b959-451b-8984-6da0b882e39c.jpg?v=1784618314",
+   "price_cad": 15.99,
+   "was_cad": 60.0,
+   "off_pct": 73,
    "sizes": [
+    "L",
     "M",
-    "S",
-    "XL"
+    "S"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Arte Antwerp",
-   "title": "Striped Trousers - Navy",
-   "url": "https://arte-antwerp.com/products/striped-trousers-black",
-   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
-   "price_cad": 158.1,
-   "was_cad": 263.5,
-   "off_pct": 40,
+   "store": "Everlane",
+   "title": "Baggy Rigid Jean | Washed Black | 30\"",
+   "url": "https://everlane.com/products/mens-baggy-rigid-jean-washed-black",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8dad3d19_0449.jpg?v=1762536521",
+   "price_cad": 46.92,
+   "was_cad": 231.84,
+   "off_pct": 80,
    "sizes": [
-    "32",
-    "36",
-    "40"
+    "32"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -58,17 +56,16 @@
    "kind": "shoes"
   },
   {
-   "store": "Folk",
-   "title": "Jerry Overshirt - Black Marl",
-   "url": "https://folkclothing.com/products/folk-jerry-overshirt-black-marl",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-jerry-overshirt-black-marl-960.jpg?v=1793711130",
-   "price_cad": 63.0,
-   "was_cad": 324.0,
-   "off_pct": 81,
+   "store": "Universal Works",
+   "title": "Brown Kennedy Stripe Boston Blazer",
+   "url": "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer",
+   "image": "https://cdn.shopify.com/s/files/1/1831/8429/files/34106_kennedy-stripe-brown_1_82dd8013-2af6-4093-849b-c3b95722660c.jpg?v=1771258043",
+   "price_cad": 178.2,
+   "was_cad": 441.0,
+   "off_pct": 60,
    "sizes": [
     "L",
     "M",
-    "S",
     "XL"
    ],
    "final_sale": false,
@@ -78,37 +75,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Striped Trousers - Navy",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Jerry Overshirt - Black Marl"
+   "Baggy Rigid Jean | Washed Black | 30\"",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Brown Kennedy Stripe Boston Blazer"
   ],
   [
    "Striped Polo Shirt - Green",
-   "Striped Trousers - Navy",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Jerry Overshirt - Black Marl"
+   "Baggy Rigid Jean | Washed Black | 30\"",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Brown Kennedy Stripe Boston Blazer"
   ],
   [
-   "Camden T-Shirt - Navy Pocket Stripe",
-   "Striped Trousers - Navy",
+   "1/4 Zip Striped Pullover Sweater - Grey",
+   "Baggy Rigid Jean | Washed Black | 30\"",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Jerry Overshirt - Black Marl"
+   "Brown Kennedy Stripe Boston Blazer"
   ]
  ],
- "total_cad": 403.6,
- "was_total_cad": 1051.49,
- "saved_cad": 647.89,
- "note": "Colors: black + brown + navy.",
+ "total_cad": 413.61,
+ "was_total_cad": 1146.83,
+ "saved_cad": 733.22,
+ "note": "Colors: black + brown.",
  "history": [
-  {
-   "date": "2026-11-25",
-   "urls": [
-    "https://canadaweathergear.com/products/618-8506-10",
-    "https://arte-antwerp.com/products/striped-trousers-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://folkclothing.com/products/folk-thomas-overshirt-dark-navy"
-   ]
-  },
   {
    "date": "2026-11-26",
    "urls": [
@@ -152,6 +140,15 @@
     "https://arte-antwerp.com/products/striped-trousers-black",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://folkclothing.com/products/folk-jerry-overshirt-black-marl"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "urls": [
+    "https://canadaweathergear.com/products/665-2902-02",
+    "https://everlane.com/products/mens-baggy-rigid-jean-washed-black",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer"
    ]
   }
  ]
