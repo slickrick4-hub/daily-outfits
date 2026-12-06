@@ -1,12 +1,12 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Two Tone Soft Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/635-5845-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_8259fa75-23c0-4382-919c-8e6f19dad37c.jpg?v=1779494139",
+   "title": "Classic Sports Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/628-5230-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_50f49ec2-ca8c-46bb-8b4a-9bbdcbb1192a.jpg?v=1783512695",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
@@ -20,18 +20,17 @@
    "kind": "top"
   },
   {
-   "store": "Everlane",
-   "title": "'90s Baggy Cargo Pant | Olive",
-   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
-   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bc7b7312_3eff.jpg?v=1762190904",
-   "price_cad": 41.4,
-   "was_cad": 204.24,
-   "off_pct": 80,
+   "store": "Arte Antwerp",
+   "title": "Striped Trousers - Navy",
+   "url": "https://arte-antwerp.com/products/striped-trousers-black",
+   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
+   "price_cad": 158.1,
+   "was_cad": 263.5,
+   "off_pct": 40,
    "sizes": [
-    "31",
     "32",
-    "34",
-    "36"
+    "36",
+    "40"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -61,17 +60,17 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-13",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-13-F.jpg?v=1796418861",
+   "title": "Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-5356-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-01-F.jpg?v=1790363119",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
     "L",
     "M",
-    "XL",
-    "XXL"
+    "S",
+    "XL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -79,38 +78,29 @@
  ],
  "alternatives": [
   [
-   "Striped Sports Polo Shirt - Blue",
-   "'90s Baggy Cargo Pant | Olive",
+   "Striped Sports Polo Shirt - Black",
+   "Striped Trousers - Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Puffer Zip-Up Vest - Olive"
+   "Zip-Up Vest - Black"
+  ],
+  [
+   "Striped Sports Polo Shirt - Blue",
+   "Striped Trousers - Navy",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Zip-Up Vest - Black"
   ],
   [
    "Rib Knit Top - Navy / Brown Stripe",
-   "'90s Baggy Cargo Pant | Olive",
+   "Striped Trousers - Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "The Canvas Organic Cotton Overshirt | Navy"
-  ],
-  [
-   "Striped 1/4 Zip Pullover Sweater - Black",
-   "'90s Baggy Cargo Pant | Olive",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Olive"
   ]
  ],
- "total_cad": 253.89,
- "was_total_cad": 788.23,
- "saved_cad": 534.34,
- "note": "Colors: black + brown + green.",
+ "total_cad": 370.59,
+ "was_total_cad": 847.49,
+ "saved_cad": 476.9,
+ "note": "Colors: black + brown + navy.",
  "history": [
-  {
-   "date": "2026-11-29",
-   "urls": [
-    "https://canadaweathergear.com/products/628-5230-01",
-    "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
-    "https://sunspel.com/products/mens-leather-loafer-in-black-mftw9488-bkaa",
-    "https://folkclothing.com/products/folk-hayley-vest-soft-khaki"
-   ]
-  },
   {
    "date": "2026-11-30",
    "urls": [
@@ -154,6 +144,15 @@
     "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-1530-13"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5230-01",
+    "https://arte-antwerp.com/products/striped-trousers-black",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-5356-01"
    ]
   }
  ]
