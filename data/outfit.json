@@ -4,16 +4,15 @@
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Contrast Logo Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/635-4042-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_47a1918c-8c03-4a38-822b-03e83c516a7b.jpg?v=1784748372",
+   "title": "Classic Contrast Polo - Grey",
+   "url": "https://canadaweathergear.com/products/635-4049-08",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_9ec8985d-4700-4796-a1e7-683a2494e687.jpg?v=1783331741",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
     "M",
-    "S",
     "XL",
     "XXL"
    ],
@@ -90,16 +89,16 @@
    "Brown Kennedy Stripe Boston Blazer"
   ],
   [
-   "1/4 Zip Striped Pullover Sweater - Black",
+   "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
    "'90s Baggy Cargo Pant | Washed Black",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Brown Kennedy Stripe Boston Blazer"
+   "Puffer Zip-Up Vest - Grey"
   ]
  ],
  "total_cad": 402.1,
  "was_total_cad": 1109.23,
  "saved_cad": 707.13,
- "note": "Colors: black + brown.",
+ "note": "Colors: black + brown + grey.",
  "history": [
   {
    "date": "2026-12-02",
@@ -149,7 +148,7 @@
   {
    "date": "2026-12-08",
    "urls": [
-    "https://canadaweathergear.com/products/635-4042-01",
+    "https://canadaweathergear.com/products/635-4049-08",
     "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer"
