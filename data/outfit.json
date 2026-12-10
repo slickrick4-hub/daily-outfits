@@ -1,36 +1,35 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Classic Contrast Polo - Grey",
-   "url": "https://canadaweathergear.com/products/635-4049-08",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_9ec8985d-4700-4796-a1e7-683a2494e687.jpg?v=1783331741",
+   "title": "Striped Sports Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/628-5232-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_00258d06-1c0e-4fe3-8ef9-3c1efdd9ff99.jpg?v=1783611821",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
-    "L",
     "M",
-    "XL",
-    "XXL"
+    "S",
+    "XL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Everlane",
-   "title": "'90s Baggy Cargo Pant | Washed Black",
-   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
-   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419",
-   "price_cad": 41.4,
-   "was_cad": 204.24,
-   "off_pct": 80,
+   "store": "Todd Snyder",
+   "title": "Italian Flannel Tuxedo Trouser",
+   "url": "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
+   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/NOV25_PA2017204_CHARCOAL_FL1_R.jpg?v=1761073879",
+   "price_cad": 212.52,
+   "was_cad": 549.24,
+   "off_pct": 61,
    "sizes": [
-    "32",
-    "33",
-    "34"
+    "31/30",
+    "31/32",
+    "32/30"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -59,17 +58,15 @@
    "kind": "shoes"
   },
   {
-   "store": "Universal Works",
-   "title": "Brown Kennedy Stripe Boston Blazer",
-   "url": "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer",
-   "image": "https://cdn.shopify.com/s/files/1/1831/8429/files/34106_kennedy-stripe-brown_1_82dd8013-2af6-4093-849b-c3b95722660c.jpg?v=1771258043",
-   "price_cad": 178.2,
-   "was_cad": 441.0,
-   "off_pct": 60,
+   "store": "Canada Weather Gear",
+   "title": "Hooded Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-1530-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-01-F.jpg?v=1794002862",
+   "price_cad": 29.99,
+   "was_cad": 120.0,
+   "off_pct": 75,
    "sizes": [
-    "L",
-    "M",
-    "XL"
+    "L"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -77,38 +74,29 @@
  ],
  "alternatives": [
   [
-   "Striped Sports Polo Shirt - Black",
-   "'90s Baggy Cargo Pant | Washed Black",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Brown Kennedy Stripe Boston Blazer"
-  ],
-  [
    "Striped Sports Polo Shirt - Blue",
-   "'90s Baggy Cargo Pant | Washed Black",
+   "Italian Flannel Tuxedo Trouser",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Brown Kennedy Stripe Boston Blazer"
+   "Hooded Zip-Up Vest - Black"
   ],
   [
    "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
-   "'90s Baggy Cargo Pant | Washed Black",
+   "Baggy Rigid Jean | Washed Black | 30\"",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Puffer Zip-Up Vest - Grey"
+   "Hooded Zip-Up Vest - Black"
+  ],
+  [
+   "Rib Knit Top - Navy / Brown Stripe",
+   "Baggy Rigid Jean | Washed Black | 30\"",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Hooded Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 402.1,
- "was_total_cad": 1109.23,
- "saved_cad": 707.13,
- "note": "Colors: black + brown + grey.",
+ "total_cad": 425.01,
+ "was_total_cad": 1133.23,
+ "saved_cad": 708.22,
+ "note": "Colors: black + brown.",
  "history": [
-  {
-   "date": "2026-12-02",
-   "urls": [
-    "https://canadaweathergear.com/products/665-2902-02",
-    "https://everlane.com/products/mens-baggy-rigid-jean-washed-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer"
-   ]
-  },
   {
    "date": "2026-12-03",
    "urls": [
@@ -152,6 +140,15 @@
     "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5232-01",
+    "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-1530-01"
    ]
   }
  ]
