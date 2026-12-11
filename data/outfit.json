@@ -1,53 +1,53 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "budget_cad": 500,
  "items": [
   {
-   "store": "Canada Weather Gear",
-   "title": "Striped Sports Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/628-5232-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_00258d06-1c0e-4fe3-8ef9-3c1efdd9ff99.jpg?v=1783611821",
-   "price_cad": 10.0,
-   "was_cad": 50.0,
-   "off_pct": 80,
+   "store": "Everlane",
+   "title": "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
+   "url": "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-OCM-POLO-LS-BLKSTPE_M1.jpg?v=1795208027",
+   "price_cad": 147.66,
+   "was_cad": 245.64,
+   "off_pct": 40,
    "sizes": [
+    "L",
     "M",
     "S",
-    "XL"
+    "XL",
+    "XS",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
    "store": "Todd Snyder",
-   "title": "Italian Flannel Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/NOV25_PA2017204_CHARCOAL_FL1_R.jpg?v=1761073879",
-   "price_cad": 212.52,
+   "title": "Italian Tuxedo Trouser",
+   "url": "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
+   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/made-in-italy-tuxedo-pant-in-navytodd-snyder-339371.jpg?v=1736193074",
+   "price_cad": 102.12,
    "was_cad": 549.24,
-   "off_pct": 61,
+   "off_pct": 81,
    "sizes": [
-    "31/30",
+    "30/32",
     "31/32",
-    "32/30"
+    "32/34",
+    "34/32",
+    "34/34"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
    "store": "Taft",
-   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
+   "title": "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "url": "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
+   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-CBK_TAFT1.jpg?v=1762447432",
    "price_cad": 172.5,
    "was_cad": 413.99,
    "off_pct": 58,
    "sizes": [
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
     "13",
     "8",
     "8.5",
@@ -59,14 +59,15 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-01-F.jpg?v=1794002862",
+   "title": "Puffer Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-5356-02",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-02-F.jpg?v=1791482525",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
-    "L"
+    "L",
+    "XL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -75,37 +76,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Flannel Tuxedo Trouser",
+   "Italian Tuxedo Trouser",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
-  ],
-  [
-   "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
-   "Baggy Rigid Jean | Washed Black | 30\"",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Black"
   ],
   [
    "Rib Knit Top - Navy / Brown Stripe",
    "Baggy Rigid Jean | Washed Black | 30\"",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Black"
+  ],
+  [
+   "1/4 Zip Striped Pullover Sweater - Grey",
+   "Italian Tuxedo Trouser",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Puffer Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 425.01,
- "was_total_cad": 1133.23,
- "saved_cad": 708.22,
- "note": "Colors: black + brown.",
+ "total_cad": 452.27,
+ "was_total_cad": 1328.87,
+ "saved_cad": 876.6,
+ "note": "Colors: black + blue + grey.",
  "history": [
-  {
-   "date": "2026-12-03",
-   "urls": [
-    "https://canadaweathergear.com/products/658-9437-07",
-    "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-1530-01"
-   ]
-  },
   {
    "date": "2026-12-04",
    "urls": [
@@ -149,6 +141,15 @@
     "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-1530-01"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "urls": [
+    "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+    "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
+    "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
+    "https://canadaweathergear.com/products/303-5356-02"
    ]
   }
  ]
