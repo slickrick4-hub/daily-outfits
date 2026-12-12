@@ -1,53 +1,51 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "budget_cad": 500,
  "items": [
   {
-   "store": "Everlane",
-   "title": "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
-   "url": "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
-   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-OCM-POLO-LS-BLKSTPE_M1.jpg?v=1795208027",
-   "price_cad": 147.66,
-   "was_cad": 245.64,
-   "off_pct": 40,
+   "store": "Canada Weather Gear",
+   "title": "1/4 Zip Striped Pullover Sweater - Grey",
+   "url": "https://canadaweathergear.com/products/658-9437-07",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_f7b3bcbb-9715-45cb-bec8-004fe92d5c22.jpg?v=1784618311",
+   "price_cad": 20.0,
+   "was_cad": 60.0,
+   "off_pct": 67,
    "sizes": [
     "L",
-    "M",
     "S",
-    "XL",
-    "XS",
-    "XXL"
+    "XL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Todd Snyder",
-   "title": "Italian Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/made-in-italy-tuxedo-pant-in-navytodd-snyder-339371.jpg?v=1736193074",
-   "price_cad": 102.12,
-   "was_cad": 549.24,
-   "off_pct": 81,
+   "store": "Everlane",
+   "title": "The Corduroy Trouser | Navy",
+   "url": "https://everlane.com/products/mens-straight-pant-corduroy-navy",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/58b34f4d_1e8a.jpg?v=1753411698",
+   "price_cad": 52.44,
+   "was_cad": 176.64,
+   "off_pct": 70,
    "sizes": [
-    "30/32",
-    "31/32",
-    "32/34",
-    "34/32",
-    "34/34"
+    "31"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
    "store": "Taft",
-   "title": "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "url": "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-CBK_TAFT1.jpg?v=1762447432",
+   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
    "price_cad": 172.5,
    "was_cad": 413.99,
    "off_pct": 58,
    "sizes": [
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
     "13",
     "8",
     "8.5",
@@ -59,14 +57,16 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Puffer Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-5356-02",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-02-F.jpg?v=1791482525",
+   "title": "Puffer Zip-Up Vest - Grey",
+   "url": "https://canadaweathergear.com/products/303-5356-16",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-16-F.jpg?v=1791482621",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
     "L",
+    "M",
+    "S",
     "XL"
    ],
    "final_sale": false,
@@ -76,37 +76,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Tuxedo Trouser",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Puffer Zip-Up Vest - Black"
+   "The Corduroy Trouser | Navy",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Hooded Zip-Up Vest - Black"
   ],
   [
    "Rib Knit Top - Navy / Brown Stripe",
-   "Baggy Rigid Jean | Washed Black | 30\"",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Puffer Zip-Up Vest - Black"
+   "Hooded Zip-Up Vest - Black"
   ],
   [
-   "1/4 Zip Striped Pullover Sweater - Grey",
-   "Italian Tuxedo Trouser",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Puffer Zip-Up Vest - Black"
+   "Striped 1/4 Zip Pullover Sweater - Black",
+   "The Corduroy Trouser | Navy",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Hooded Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 452.27,
- "was_total_cad": 1328.87,
- "saved_cad": 876.6,
- "note": "Colors: black + blue + grey.",
+ "total_cad": 274.93,
+ "was_total_cad": 770.63,
+ "saved_cad": 495.7,
+ "note": "Colors: brown + grey + navy.",
  "history": [
-  {
-   "date": "2026-12-04",
-   "urls": [
-    "https://canadaweathergear.com/products/635-5845-08",
-    "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-    "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-    "https://canadaweathergear.com/products/303-5356-02"
-   ]
-  },
   {
    "date": "2026-12-05",
    "urls": [
@@ -150,6 +141,15 @@
     "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
     "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
     "https://canadaweathergear.com/products/303-5356-02"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "urls": [
+    "https://canadaweathergear.com/products/658-9437-07",
+    "https://everlane.com/products/mens-straight-pant-corduroy-navy",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-5356-16"
    ]
   }
  ]
