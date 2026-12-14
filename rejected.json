@@ -1,166 +1,166 @@
 {
  "needsupply.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "hickorees.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "rivetandhide.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "havenshop.com": {
   "reason": "Shopify feed has fewer than 5 products | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "tombolo.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "peterblair.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "bylt.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "tracksmith.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "engineeredgarments.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "cultivatorco.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "stevensonoverall.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "baldwindenim.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "nudiejeans.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "oldbluecosf.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "danner.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "parabootusa.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "atoms.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "veja-store.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "grenson.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "theloaferco.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "tilleys.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "nau.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "topo-designs.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "spierandmackay.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "buckmason.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "percivalclothing.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "lucafaloni.com": {
   "reason": "Shopify: HTTPError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "sidmashburn.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "wytheny.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "outclassattire.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "debonnefacture.com": {
   "reason": "Shopify: URLError | WooCommerce: URLError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "morjas.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "carminashoemaker.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "yuketen.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-09"
+  "date": "2026-12-14"
  },
  "vuoriclothing.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  },
  "paige.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  },
  "mavi.com": {
-  "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-13"
+  "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
+  "date": "2026-12-14"
  },
  "publicrec.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  },
  "rhone.com": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  },
  "hiutdenim.co.uk": {
   "reason": "Shopify: HTTPError | WooCommerce: HTTPError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  },
  "emestudios.com": {
   "reason": "Shopify: JSONDecodeError | WooCommerce: JSONDecodeError",
-  "date": "2026-11-13"
+  "date": "2026-12-14"
  }
 }
