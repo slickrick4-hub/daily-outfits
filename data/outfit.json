@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Two Tone Soft Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/635-5845-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_8259fa75-23c0-4382-919c-8e6f19dad37c.jpg?v=1779494139",
+   "title": "Classic Sports Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/628-5230-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_50f49ec2-ca8c-46bb-8b4a-9bbdcbb1192a.jpg?v=1783512695",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
@@ -21,16 +21,18 @@
   },
   {
    "store": "Todd Snyder",
-   "title": "Italian Flannel Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/NOV25_PA2017204_CHARCOAL_FL1_R.jpg?v=1761073879",
-   "price_cad": 212.52,
+   "title": "Italian Tuxedo Trouser",
+   "url": "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
+   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/made-in-italy-tuxedo-pant-in-navytodd-snyder-339371.jpg?v=1736193074",
+   "price_cad": 102.12,
    "was_cad": 549.24,
-   "off_pct": 61,
+   "off_pct": 81,
    "sizes": [
-    "31/30",
+    "30/32",
     "31/32",
-    "32/30"
+    "32/34",
+    "34/32",
+    "34/34"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -60,15 +62,14 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-13",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-13-F.jpg?v=1796418861",
+   "title": "Puffer Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-5356-02",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-02-F.jpg?v=1791482525",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
-    "L",
-    "XL"
+    "L"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -77,37 +78,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Italian Flannel Tuxedo Trouser",
+   "Italian Tuxedo Trouser",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Black"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Flannel Tuxedo Trouser",
+   "Italian Tuxedo Trouser",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Black"
   ],
   [
-   "Cotton Merino Sweater Polo | Heathered Grey / Olive",
-   "'90s Baggy Cargo Pant | Washed Black",
+   "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
+   "Italian Tuxedo Trouser",
    "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 425.01,
+ "total_cad": 314.61,
  "was_total_cad": 1133.23,
- "saved_cad": 708.22,
- "note": "Colors: black + brown.",
+ "saved_cad": 818.62,
+ "note": "Colors: black + blue + brown.",
  "history": [
-  {
-   "date": "2026-12-10",
-   "urls": [
-    "https://canadaweathergear.com/products/628-5232-01",
-    "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-1530-01"
-   ]
-  },
   {
    "date": "2026-12-11",
    "urls": [
@@ -151,6 +143,15 @@
     "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-1530-13"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5230-01",
+    "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-5356-02"
    ]
   }
  ]
