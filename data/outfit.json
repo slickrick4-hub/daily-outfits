@@ -1,18 +1,17 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Classic Sports Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/628-5230-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_50f49ec2-ca8c-46bb-8b4a-9bbdcbb1192a.jpg?v=1783512695",
+   "title": "Lightweight Polo - Navy",
+   "url": "https://canadaweathergear.com/products/627-8240-40",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_164cdbfa-55e4-4bc7-a4cc-23a0d701353a.jpg?v=1781495284",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
-    "M",
     "S",
     "XL"
    ],
@@ -20,15 +19,17 @@
    "kind": "top"
   },
   {
-   "store": "Everlane",
-   "title": "The Corduroy Trouser | Navy",
-   "url": "https://everlane.com/products/mens-straight-pant-corduroy-navy",
-   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/58b34f4d_1e8a.jpg?v=1753411698",
-   "price_cad": 52.44,
-   "was_cad": 176.64,
-   "off_pct": 70,
+   "store": "Arte Antwerp",
+   "title": "Striped Trousers - Navy",
+   "url": "https://arte-antwerp.com/products/striped-trousers-black",
+   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
+   "price_cad": 158.1,
+   "was_cad": 263.5,
+   "off_pct": 40,
    "sizes": [
-    "31"
+    "32",
+    "36",
+    "40"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -58,15 +59,16 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-5356-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-01-F.jpg?v=1790363119",
+   "title": "Puffer Zip-Up Vest - Olive",
+   "url": "https://canadaweathergear.com/products/303-5356-88",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-88-F.jpg?v=1791482571",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
     "L",
     "M",
+    "S",
     "XL"
    ],
    "final_sale": false,
@@ -76,37 +78,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "The Corduroy Trouser | Navy",
+   "Striped Trousers - Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Zip-Up Vest - Black"
+   "Colour Block Hooded Vest - Black"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "The Corduroy Trouser | Navy",
+   "Striped Trousers - Navy",
    "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Zip-Up Vest - Black"
+   "Colour Block Hooded Vest - Black"
   ],
   [
    "Rib Knit Top - Navy / Brown Stripe",
-   "The Corduroy Trouser | Navy",
+   "Striped Trousers - Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
    "Puffer Zip-Up Vest - Olive"
   ]
  ],
- "total_cad": 264.93,
- "was_total_cad": 760.63,
- "saved_cad": 495.7,
- "note": "Colors: black + brown + navy.",
+ "total_cad": 370.59,
+ "was_total_cad": 847.49,
+ "saved_cad": 476.9,
+ "note": "Colors: brown + green + navy.",
  "history": [
-  {
-   "date": "2026-12-12",
-   "urls": [
-    "https://canadaweathergear.com/products/658-9437-07",
-    "https://everlane.com/products/mens-straight-pant-corduroy-navy",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-5356-16"
-   ]
-  },
   {
    "date": "2026-12-13",
    "urls": [
@@ -150,6 +143,15 @@
     "https://everlane.com/products/mens-straight-pant-corduroy-navy",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-5356-01"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "urls": [
+    "https://canadaweathergear.com/products/627-8240-40",
+    "https://arte-antwerp.com/products/striped-trousers-black",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-5356-88"
    ]
   }
  ]
