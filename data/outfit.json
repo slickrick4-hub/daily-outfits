@@ -1,17 +1,18 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Lightweight Polo - Navy",
-   "url": "https://canadaweathergear.com/products/627-8240-40",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_164cdbfa-55e4-4bc7-a4cc-23a0d701353a.jpg?v=1781495284",
+   "title": "Two Tone Soft Polo Shirt - Grey",
+   "url": "https://canadaweathergear.com/products/635-5845-08",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_d878a7e7-4136-449d-8484-4a2823af771f.jpg?v=1784863688",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
+    "M",
     "S",
     "XL"
    ],
@@ -19,17 +20,19 @@
    "kind": "top"
   },
   {
-   "store": "Arte Antwerp",
-   "title": "Striped Trousers - Navy",
-   "url": "https://arte-antwerp.com/products/striped-trousers-black",
-   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
-   "price_cad": 158.1,
-   "was_cad": 263.5,
-   "off_pct": 40,
+   "store": "Everlane",
+   "title": "'90s Baggy Cargo Pant | Olive",
+   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bc7b7312_3eff.jpg?v=1762190904",
+   "price_cad": 41.4,
+   "was_cad": 204.24,
+   "off_pct": 80,
    "sizes": [
+    "31",
     "32",
+    "34",
     "36",
-    "40"
+    "38"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -58,17 +61,16 @@
    "kind": "shoes"
   },
   {
-   "store": "Canada Weather Gear",
-   "title": "Puffer Zip-Up Vest - Olive",
-   "url": "https://canadaweathergear.com/products/303-5356-88",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-88-F.jpg?v=1791482571",
-   "price_cad": 29.99,
-   "was_cad": 120.0,
-   "off_pct": 75,
+   "store": "Universal Works",
+   "title": "Brown Kennedy Stripe Boston Blazer",
+   "url": "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer",
+   "image": "https://cdn.shopify.com/s/files/1/1831/8429/files/34106_kennedy-stripe-brown_1_82dd8013-2af6-4093-849b-c3b95722660c.jpg?v=1771258043",
+   "price_cad": 178.2,
+   "was_cad": 441.0,
+   "off_pct": 60,
    "sizes": [
     "L",
     "M",
-    "S",
     "XL"
    ],
    "final_sale": false,
@@ -78,37 +80,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Striped Trousers - Navy",
+   "Italian Tuxedo Trouser",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Colour Block Hooded Vest - Black"
+   "Brown Kennedy Stripe Boston Blazer"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Striped Trousers - Navy",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Colour Block Hooded Vest - Black"
+   "Italian Tuxedo Trouser",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Brown Kennedy Stripe Boston Blazer"
   ],
   [
-   "Rib Knit Top - Navy / Brown Stripe",
-   "Striped Trousers - Navy",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Puffer Zip-Up Vest - Olive"
+   "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
+   "Italian Tuxedo Trouser",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Hooded Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 370.59,
- "was_total_cad": 847.49,
- "saved_cad": 476.9,
- "note": "Colors: brown + green + navy.",
+ "total_cad": 402.1,
+ "was_total_cad": 1109.23,
+ "saved_cad": 707.13,
+ "note": "Colors: brown + green + grey.",
  "history": [
-  {
-   "date": "2026-12-13",
-   "urls": [
-    "https://canadaweathergear.com/products/635-5845-08",
-    "https://arte-antwerp.com/products/striped-trousers-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-5356-84"
-   ]
-  },
   {
    "date": "2026-12-14",
    "urls": [
@@ -152,6 +145,15 @@
     "https://arte-antwerp.com/products/striped-trousers-black",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-5356-88"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "urls": [
+    "https://canadaweathergear.com/products/635-5845-08",
+    "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://universalworks.co.uk/products/brown-kennedy-stripe-boston-blazer"
    ]
   }
  ]
