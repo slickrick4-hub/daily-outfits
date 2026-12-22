@@ -1,35 +1,39 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "budget_cad": 500,
  "items": [
   {
-   "store": "Canada Weather Gear",
-   "title": "1/4 Zip Striped Pullover Sweater - Grey",
-   "url": "https://canadaweathergear.com/products/658-9437-07",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_f7b3bcbb-9715-45cb-bec8-004fe92d5c22.jpg?v=1784618311",
-   "price_cad": 20.0,
-   "was_cad": 60.0,
-   "off_pct": 67,
+   "store": "Everlane",
+   "title": "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
+   "url": "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-OCM-POLO-LS-BLKSTPE_M1.jpg?v=1795208027",
+   "price_cad": 172.5,
+   "was_cad": 245.64,
+   "off_pct": 30,
    "sizes": [
-    "L"
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Folk",
-   "title": "Wide Fit Trouser - Black Charcoal Stripe",
-   "url": "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-wide-fit-trouser-black-stripe-flat-front.jpg?v=1782143021",
-   "price_cad": 216.0,
-   "was_cad": 315.0,
-   "off_pct": 31,
+   "store": "Everlane",
+   "title": "'90s Baggy Cargo Pant | Washed Black",
+   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419",
+   "price_cad": 41.4,
+   "was_cad": 204.24,
+   "off_pct": 80,
    "sizes": [
-    "30",
     "32",
+    "33",
     "34",
-    "36",
-    "38"
+    "35"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -59,16 +63,15 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-60",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-60-F.jpg?v=1791482536",
+   "title": "Puffer Zip-Up Vest - Grey",
+   "url": "https://canadaweathergear.com/products/303-5356-16",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-16-F.jpg?v=1791482621",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
     "L",
     "M",
-    "S",
     "XL",
     "XXL"
    ],
@@ -79,37 +82,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Wide Fit Trouser - Black Charcoal Stripe",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Zip-Up Vest - Black"
   ],
   [
-   "Striped Sports Polo Shirt - Pink",
-   "Wide Fit Trouser - Black Charcoal Stripe",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Rib Knit Top - Navy / Brown Stripe",
+   "The Corduroy Trouser | Navy",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Puffer Zip-Up Vest - Grey"
   ],
   [
    "Two Tone Soft Polo Shirt - Black",
-   "Wide Fit Trouser - Black Charcoal Stripe",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 438.49,
- "was_total_cad": 908.99,
- "saved_cad": 470.5,
+ "total_cad": 416.39,
+ "was_total_cad": 983.87,
+ "saved_cad": 567.48,
  "note": "Colors: black + brown + grey.",
  "history": [
-  {
-   "date": "2026-12-16",
-   "urls": [
-    "https://canadaweathergear.com/products/635-4049-01",
-    "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-5356-02"
-   ]
-  },
   {
    "date": "2026-12-17",
    "urls": [
@@ -153,6 +147,15 @@
     "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-1530-60"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "urls": [
+    "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+    "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-5356-16"
    ]
   }
  ]
