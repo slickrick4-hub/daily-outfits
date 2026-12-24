@@ -1,67 +1,74 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Striped Sports Polo Shirt - Pink",
-   "url": "https://canadaweathergear.com/products/628-5233-50",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_da11e013-c9ba-4aa3-a5f2-9927f89fed82.jpg?v=1783495100",
+   "title": "Two Tone Soft Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/635-5845-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_8259fa75-23c0-4382-919c-8e6f19dad37c.jpg?v=1779494139",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
     "M",
+    "S",
     "XL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Arte Antwerp",
-   "title": "Striped Trousers - Navy",
-   "url": "https://arte-antwerp.com/products/striped-trousers-black",
-   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
-   "price_cad": 158.1,
-   "was_cad": 263.5,
-   "off_pct": 40,
+   "store": "Everlane",
+   "title": "The Corduroy Trouser | Navy",
+   "url": "https://everlane.com/products/mens-straight-pant-corduroy-navy",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/58b34f4d_1e8a.jpg?v=1753411698",
+   "price_cad": 52.44,
+   "was_cad": 176.64,
+   "off_pct": 70,
    "sizes": [
-    "32",
-    "36",
-    "40"
+    "31"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
    "store": "Taft",
-   "title": "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "url": "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-CBK_TAFT1.jpg?v=1762447432",
+   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
    "price_cad": 172.5,
    "was_cad": 413.99,
    "off_pct": 58,
    "sizes": [
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
     "13",
+    "8",
     "8.5",
-    "9"
+    "9",
+    "9.5"
    ],
    "final_sale": false,
    "kind": "shoes"
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-5356-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-01-F.jpg?v=1790363119",
+   "title": "Hooded Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-1530-02",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_dfce7c28-d709-414f-861e-4825f45b8ce7.jpg?v=1789499914",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
     "L",
     "M",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -70,37 +77,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Striped Trousers - Navy",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Zip-Up Vest - Black"
+   "Hooded Zip-Up Vest - Black"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Striped Trousers - Navy",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
    "Puffer Zip-Up Vest - Olive"
   ],
   [
    "Rib Knit Top - Navy / Brown Stripe",
-   "Striped Trousers - Navy",
+   "The Corduroy Trouser | Navy",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
    "Puffer Zip-Up Vest - Olive"
   ]
  ],
- "total_cad": 370.59,
- "was_total_cad": 847.49,
- "saved_cad": 476.9,
- "note": "Colors: black + bright + navy.",
+ "total_cad": 264.93,
+ "was_total_cad": 760.63,
+ "saved_cad": 495.7,
+ "note": "Colors: black + brown + navy.",
  "history": [
-  {
-   "date": "2026-12-18",
-   "urls": [
-    "https://canadaweathergear.com/products/627-8240-40",
-    "https://arte-antwerp.com/products/striped-trousers-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-5356-88"
-   ]
-  },
   {
    "date": "2026-12-19",
    "urls": [
@@ -144,6 +142,15 @@
     "https://arte-antwerp.com/products/striped-trousers-black",
     "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
     "https://canadaweathergear.com/products/303-5356-01"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "urls": [
+    "https://canadaweathergear.com/products/635-5845-01",
+    "https://everlane.com/products/mens-straight-pant-corduroy-navy",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-1530-02"
    ]
   }
  ]
