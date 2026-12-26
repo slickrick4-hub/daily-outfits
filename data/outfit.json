@@ -1,18 +1,17 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Classic Sports Polo Shirt - Navy",
-   "url": "https://canadaweathergear.com/products/628-5230-40",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_1d802ab2-5850-4048-b829-dc22038c56b4.jpg?v=1783537171",
+   "title": "Classic Contrast Polo - Black",
+   "url": "https://canadaweathergear.com/products/635-4049-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_1dd48b24-f737-42cc-ae89-863288205c31.jpg?v=1784139585",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
-    "M",
     "XL",
     "XXL"
    ],
@@ -20,35 +19,41 @@
    "kind": "top"
   },
   {
-   "store": "Todd Snyder",
-   "title": "Italian Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/made-in-italy-tuxedo-pant-in-navytodd-snyder-339371.jpg?v=1736193074",
-   "price_cad": 102.12,
-   "was_cad": 549.24,
-   "off_pct": 81,
+   "store": "Folk",
+   "title": "Wide Fit Trouser - Black Charcoal Stripe",
+   "url": "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-wide-fit-trouser-black-stripe-flat-front.jpg?v=1782143021",
+   "price_cad": 216.0,
+   "was_cad": 315.0,
+   "off_pct": 31,
    "sizes": [
-    "30/32",
-    "31/32",
-    "32/34",
-    "34/32",
-    "34/34"
+    "30",
+    "32",
+    "34",
+    "36",
+    "38"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
    "store": "Taft",
-   "title": "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "url": "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-CBK_TAFT1.jpg?v=1762447432",
-   "price_cad": 172.5,
+   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
+   "price_cad": 81.42,
    "was_cad": 413.99,
-   "off_pct": 58,
+   "off_pct": 80,
    "sizes": [
-    "13",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "8",
     "8.5",
-    "9"
+    "9",
+    "9.5"
    ],
    "final_sale": false,
    "kind": "shoes"
@@ -56,8 +61,8 @@
   {
    "store": "Canada Weather Gear",
    "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-01-F.jpg?v=1794002862",
+   "url": "https://canadaweathergear.com/products/303-1530-60",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-60-F.jpg?v=1791482536",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
@@ -75,37 +80,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Italian Tuxedo Trouser",
+   "Wide Fit Trouser - Black Charcoal Stripe",
    "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
    "Hooded Zip-Up Vest - Black"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Tuxedo Trouser",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
+   "Wide Fit Trouser - Black Charcoal Stripe",
+   "The Sterling Penny Loafer in Black Croco (Final Sale)",
    "Hooded Zip-Up Vest - Black"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Italian Tuxedo Trouser",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
+   "Italian Flannel Tuxedo Trouser",
+   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
    "Hooded Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 314.61,
- "was_total_cad": 1133.23,
- "saved_cad": 818.62,
- "note": "Colors: black + blue + navy.",
+ "total_cad": 337.41,
+ "was_total_cad": 898.99,
+ "saved_cad": 561.58,
+ "note": "Colors: black + brown + grey.",
  "history": [
-  {
-   "date": "2026-12-20",
-   "urls": [
-    "https://canadaweathergear.com/products/628-5232-01",
-    "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-1530-01"
-   ]
-  },
   {
    "date": "2026-12-21",
    "urls": [
@@ -149,6 +145,15 @@
     "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
     "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
     "https://canadaweathergear.com/products/303-1530-01"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "urls": [
+    "https://canadaweathergear.com/products/635-4049-01",
+    "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
+    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
+    "https://canadaweathergear.com/products/303-1530-60"
    ]
   }
  ]
