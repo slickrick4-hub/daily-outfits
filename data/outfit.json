@@ -1,71 +1,15 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Classic Contrast Polo - Black",
-   "url": "https://canadaweathergear.com/products/635-4049-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_1dd48b24-f737-42cc-ae89-863288205c31.jpg?v=1784139585",
+   "title": "Contrast Logo Polo Shirt - Black",
+   "url": "https://canadaweathergear.com/products/635-4042-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_47a1918c-8c03-4a38-822b-03e83c516a7b.jpg?v=1784748372",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
-   "sizes": [
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "final_sale": false,
-   "kind": "top"
-  },
-  {
-   "store": "Folk",
-   "title": "Wide Fit Trouser - Black Charcoal Stripe",
-   "url": "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-wide-fit-trouser-black-stripe-flat-front.jpg?v=1782143021",
-   "price_cad": 216.0,
-   "was_cad": 315.0,
-   "off_pct": 31,
-   "sizes": [
-    "30",
-    "32",
-    "34",
-    "36",
-    "38"
-   ],
-   "final_sale": false,
-   "kind": "bottom"
-  },
-  {
-   "store": "Taft",
-   "title": "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "url": "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-   "image": "https://cdn.shopify.com/s/files/1/0468/9441/files/LF-STERLING-BRF_TAFT1.jpg?v=1762447431",
-   "price_cad": 81.42,
-   "was_cad": 413.99,
-   "off_pct": 80,
-   "sizes": [
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "8",
-    "8.5",
-    "9",
-    "9.5"
-   ],
-   "final_sale": false,
-   "kind": "shoes"
-  },
-  {
-   "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-60",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-60-F.jpg?v=1791482536",
-   "price_cad": 29.99,
-   "was_cad": 120.0,
-   "off_pct": 75,
    "sizes": [
     "L",
     "M",
@@ -74,43 +18,81 @@
     "XXL"
    ],
    "final_sale": false,
+   "kind": "top"
+  },
+  {
+   "store": "Todd Snyder",
+   "title": "Italian Flannel Tuxedo Trouser",
+   "url": "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
+   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/NOV25_PA2017204_CHARCOAL_FL1_R.jpg?v=1761073879",
+   "price_cad": 212.52,
+   "was_cad": 549.24,
+   "off_pct": 61,
+   "sizes": [
+    "31/30",
+    "35/32"
+   ],
+   "final_sale": false,
+   "kind": "bottom"
+  },
+  {
+   "store": "Nisolo",
+   "title": "Rey Everyday Derby Tobacco",
+   "url": "https://nisolo.com/products/rey-everyday-derby-tobacco",
+   "image": "https://cdn.shopify.com/s/files/1/0277/9027/files/MF-1024-TOB_Pair_Front_31351.jpg?v=1739934791",
+   "price_cad": 136.62,
+   "was_cad": 342.24,
+   "off_pct": 60,
+   "sizes": [
+    "11",
+    "11.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "final_sale": false,
+   "kind": "shoes"
+  },
+  {
+   "store": "Canada Weather Gear",
+   "title": "Puffer Zip-Up Vest - Olive",
+   "url": "https://canadaweathergear.com/products/303-5356-88",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-88-F.jpg?v=1791482571",
+   "price_cad": 29.99,
+   "was_cad": 120.0,
+   "off_pct": 75,
+   "sizes": [
+    "M"
+   ],
+   "final_sale": false,
    "kind": "outerwear"
   }
  ],
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Wide Fit Trouser - Black Charcoal Stripe",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Italian Flannel Tuxedo Trouser",
+   "Rey Everyday Derby Tobacco",
+   "Puffer Zip-Up Vest - Olive"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Wide Fit Trouser - Black Charcoal Stripe",
-   "The Sterling Penny Loafer in Black Croco (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Italian Flannel Tuxedo Trouser",
+   "Rey Everyday Derby Tobacco",
+   "Puffer Zip-Up Vest - Olive"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
    "Italian Flannel Tuxedo Trouser",
-   "The Sterling Penny Loafer in Brown Floral Suede (Final Sale)",
-   "Hooded Zip-Up Vest - Black"
+   "Rey Everyday Derby Tobacco",
+   "Puffer Zip-Up Vest - Olive"
   ]
  ],
- "total_cad": 337.41,
- "was_total_cad": 898.99,
- "saved_cad": 561.58,
- "note": "Colors: black + brown + grey.",
+ "total_cad": 389.13,
+ "was_total_cad": 1061.48,
+ "saved_cad": 672.35,
+ "note": "Colors: black + green.",
  "history": [
-  {
-   "date": "2026-12-21",
-   "urls": [
-    "https://canadaweathergear.com/products/658-9437-07",
-    "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-1530-60"
-   ]
-  },
   {
    "date": "2026-12-22",
    "urls": [
@@ -154,6 +136,15 @@
     "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
     "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
     "https://canadaweathergear.com/products/303-1530-60"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "urls": [
+    "https://canadaweathergear.com/products/635-4042-01",
+    "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
+    "https://nisolo.com/products/rey-everyday-derby-tobacco",
+    "https://canadaweathergear.com/products/303-5356-88"
    ]
   }
  ]
