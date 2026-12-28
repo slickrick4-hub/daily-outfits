@@ -1,12 +1,12 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Contrast Logo Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/635-4042-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_47a1918c-8c03-4a38-822b-03e83c516a7b.jpg?v=1784748372",
+   "title": "Lightweight Polo - Black",
+   "url": "https://canadaweathergear.com/products/627-8240-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_0f797b23-787e-477e-9fed-46a73785c32d.jpg?v=1781147425",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
@@ -14,23 +14,23 @@
     "L",
     "M",
     "S",
-    "XL",
-    "XXL"
+    "XL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Todd Snyder",
-   "title": "Italian Flannel Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/NOV25_PA2017204_CHARCOAL_FL1_R.jpg?v=1761073879",
-   "price_cad": 212.52,
-   "was_cad": 549.24,
-   "off_pct": 61,
+   "store": "Arte Antwerp",
+   "title": "Striped Trousers - Navy",
+   "url": "https://arte-antwerp.com/products/striped-trousers-black",
+   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
+   "price_cad": 158.1,
+   "was_cad": 263.5,
+   "off_pct": 40,
    "sizes": [
-    "31/30",
-    "35/32"
+    "32",
+    "36",
+    "40"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -55,14 +55,15 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Puffer Zip-Up Vest - Olive",
-   "url": "https://canadaweathergear.com/products/303-5356-88",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-88-F.jpg?v=1791482571",
+   "title": "Colour Block Camo Hooded Vest - Olive",
+   "url": "https://canadaweathergear.com/products/303-2250-84",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_a1eea5ca-65b7-4332-9412-ccc835acced1.jpg?v=1784618289",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
-    "M"
+    "M",
+    "XL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -71,37 +72,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Italian Flannel Tuxedo Trouser",
+   "Striped Trousers - Navy",
    "Rey Everyday Derby Tobacco",
-   "Puffer Zip-Up Vest - Olive"
+   "Colour Block Camo Hooded Vest - Olive"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Flannel Tuxedo Trouser",
+   "Striped Trousers - Navy",
    "Rey Everyday Derby Tobacco",
-   "Puffer Zip-Up Vest - Olive"
+   "Men's Travel Merino Overshirt - Merlot"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Italian Flannel Tuxedo Trouser",
+   "Striped Trousers - Navy",
    "Rey Everyday Derby Tobacco",
-   "Puffer Zip-Up Vest - Olive"
+   "Colour Block Camo Hooded Vest - Olive"
   ]
  ],
- "total_cad": 389.13,
- "was_total_cad": 1061.48,
- "saved_cad": 672.35,
- "note": "Colors: black + green.",
+ "total_cad": 334.71,
+ "was_total_cad": 775.74,
+ "saved_cad": 441.03,
+ "note": "Colors: black + green + navy.",
  "history": [
-  {
-   "date": "2026-12-22",
-   "urls": [
-    "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
-    "https://everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-5356-16"
-   ]
-  },
   {
    "date": "2026-12-23",
    "urls": [
@@ -145,6 +137,15 @@
     "https://toddsnyder.com/products/flannel-straight-fit-tux-trousercharcoal",
     "https://nisolo.com/products/rey-everyday-derby-tobacco",
     "https://canadaweathergear.com/products/303-5356-88"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "urls": [
+    "https://canadaweathergear.com/products/627-8240-01",
+    "https://arte-antwerp.com/products/striped-trousers-black",
+    "https://nisolo.com/products/rey-everyday-derby-tobacco",
+    "https://canadaweathergear.com/products/303-2250-84"
    ]
   }
  ]
