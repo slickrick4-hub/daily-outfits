@@ -1,18 +1,17 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Lightweight Polo - Black",
-   "url": "https://canadaweathergear.com/products/627-8240-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_0f797b23-787e-477e-9fed-46a73785c32d.jpg?v=1781147425",
+   "title": "Lightweight Polo - Navy",
+   "url": "https://canadaweathergear.com/products/627-8240-40",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_164cdbfa-55e4-4bc7-a4cc-23a0d701353a.jpg?v=1781495284",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
     "L",
-    "M",
     "S",
     "XL"
    ],
@@ -20,50 +19,56 @@
    "kind": "top"
   },
   {
-   "store": "Arte Antwerp",
-   "title": "Striped Trousers - Navy",
-   "url": "https://arte-antwerp.com/products/striped-trousers-black",
-   "image": "https://cdn.shopify.com/s/files/1/0844/1061/files/striopednavypants.jpg?v=1720687716",
-   "price_cad": 158.1,
-   "was_cad": 263.5,
-   "off_pct": 40,
+   "store": "Everlane",
+   "title": "'90s Baggy Cargo Pant | Olive",
+   "url": "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bc7b7312_3eff.jpg?v=1762190904",
+   "price_cad": 41.4,
+   "was_cad": 204.24,
+   "off_pct": 80,
    "sizes": [
+    "31",
     "32",
+    "34",
     "36",
-    "40"
+    "38"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
-   "store": "Nisolo",
-   "title": "Rey Everyday Derby Tobacco",
-   "url": "https://nisolo.com/products/rey-everyday-derby-tobacco",
-   "image": "https://cdn.shopify.com/s/files/1/0277/9027/files/MF-1024-TOB_Pair_Front_31351.jpg?v=1739934791",
-   "price_cad": 136.62,
-   "was_cad": 342.24,
-   "off_pct": 60,
+   "store": "Oliver Spencer",
+   "title": "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "url": "https://oliverspencer.co.uk/products/solovair-x-oliver-spencer-navy-suede-loafer",
+   "image": "https://cdn.shopify.com/s/files/1/0272/3338/6538/files/OSMStudioSolovairShoesPennyLoaferSuedeNavy.jpg?v=1683284425",
+   "price_cad": 342.0,
+   "was_cad": 430.2,
+   "off_pct": 21,
    "sizes": [
+    "10",
+    "10.5",
     "11",
-    "11.5",
-    "8",
+    "7",
     "8.5",
-    "9"
+    "9",
+    "9.5"
    ],
    "final_sale": false,
    "kind": "shoes"
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Colour Block Camo Hooded Vest - Olive",
-   "url": "https://canadaweathergear.com/products/303-2250-84",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_a1eea5ca-65b7-4332-9412-ccc835acced1.jpg?v=1784618289",
+   "title": "Puffer Zip-Up Vest - Grey",
+   "url": "https://canadaweathergear.com/products/303-5356-16",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-16-F.jpg?v=1791482621",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
    "sizes": [
+    "L",
     "M",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -72,37 +77,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Black",
-   "Striped Trousers - Navy",
-   "Rey Everyday Derby Tobacco",
-   "Colour Block Camo Hooded Vest - Olive"
+   "'90s Baggy Cargo Pant | Olive",
+   "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "Zip-Up Vest - Black"
   ],
   [
    "Striped Sports Polo Shirt - Blue",
-   "Striped Trousers - Navy",
-   "Rey Everyday Derby Tobacco",
-   "Men's Travel Merino Overshirt - Merlot"
+   "'90s Baggy Cargo Pant | Washed Black",
+   "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "Zip-Up Vest - Black"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Striped Trousers - Navy",
-   "Rey Everyday Derby Tobacco",
-   "Colour Block Camo Hooded Vest - Olive"
+   "'90s Baggy Cargo Pant | Olive",
+   "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "Puffer Zip-Up Vest - Grey"
   ]
  ],
- "total_cad": 334.71,
- "was_total_cad": 775.74,
- "saved_cad": 441.03,
- "note": "Colors: black + green + navy.",
+ "total_cad": 423.39,
+ "was_total_cad": 804.44,
+ "saved_cad": 381.05,
+ "note": "Colors: green + grey + navy.",
  "history": [
-  {
-   "date": "2026-12-23",
-   "urls": [
-    "https://canadaweathergear.com/products/628-5233-50",
-    "https://arte-antwerp.com/products/striped-trousers-black",
-    "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-    "https://canadaweathergear.com/products/303-5356-01"
-   ]
-  },
   {
    "date": "2026-12-24",
    "urls": [
@@ -146,6 +142,15 @@
     "https://arte-antwerp.com/products/striped-trousers-black",
     "https://nisolo.com/products/rey-everyday-derby-tobacco",
     "https://canadaweathergear.com/products/303-2250-84"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "urls": [
+    "https://canadaweathergear.com/products/627-8240-40",
+    "https://everlane.com/products/mens-90s-baggy-cargo-pant-olive",
+    "https://oliverspencer.co.uk/products/solovair-x-oliver-spencer-navy-suede-loafer",
+    "https://canadaweathergear.com/products/303-5356-16"
    ]
   }
  ]
