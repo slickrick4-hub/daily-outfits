@@ -1,56 +1,53 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "budget_cad": 500,
  "items": [
   {
    "store": "Canada Weather Gear",
-   "title": "Striped Sports Polo Shirt - Black",
-   "url": "https://canadaweathergear.com/products/628-5232-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_00258d06-1c0e-4fe3-8ef9-3c1efdd9ff99.jpg?v=1783611821",
+   "title": "Striped Sports Polo Shirt - Pink",
+   "url": "https://canadaweathergear.com/products/628-5233-50",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_da11e013-c9ba-4aa3-a5f2-9927f89fed82.jpg?v=1783495100",
    "price_cad": 10.0,
    "was_cad": 50.0,
    "off_pct": 80,
    "sizes": [
+    "L",
     "M",
-    "S",
     "XL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Todd Snyder",
-   "title": "Italian Tuxedo Trouser",
-   "url": "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-   "image": "https://cdn.shopify.com/s/files/1/0186/1574/files/made-in-italy-tuxedo-pant-in-navytodd-snyder-339371.jpg?v=1736193074",
-   "price_cad": 102.12,
-   "was_cad": 549.24,
-   "off_pct": 81,
+   "store": "Folk",
+   "title": "Wide Fit Trouser - Black Charcoal Stripe",
+   "url": "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-wide-fit-trouser-black-stripe-flat-front.jpg?v=1782143021",
+   "price_cad": 216.0,
+   "was_cad": 315.0,
+   "off_pct": 31,
    "sizes": [
-    "30/32",
-    "31/32",
-    "32/34",
-    "34/34"
+    "30",
+    "34",
+    "36"
    ],
    "final_sale": false,
    "kind": "bottom"
   },
   {
-   "store": "Oliver Spencer",
-   "title": "Solovair x Oliver Spencer Penny Loafer Navy Suede",
-   "url": "https://oliverspencer.co.uk/products/solovair-x-oliver-spencer-navy-suede-loafer",
-   "image": "https://cdn.shopify.com/s/files/1/0272/3338/6538/files/OSMStudioSolovairShoesPennyLoaferSuedeNavy.jpg?v=1683284425",
-   "price_cad": 342.0,
-   "was_cad": 430.2,
-   "off_pct": 21,
+   "store": "Nisolo",
+   "title": "Rey Everyday Derby Tobacco",
+   "url": "https://nisolo.com/products/rey-everyday-derby-tobacco",
+   "image": "https://cdn.shopify.com/s/files/1/0277/9027/files/MF-1024-TOB_Pair_Front_31351.jpg?v=1739934791",
+   "price_cad": 136.62,
+   "was_cad": 342.24,
+   "off_pct": 60,
    "sizes": [
-    "10",
-    "10.5",
     "11",
-    "7",
+    "11.5",
+    "8",
     "8.5",
-    "9",
-    "9.5"
+    "9"
    ],
    "final_sale": false,
    "kind": "shoes"
@@ -58,8 +55,8 @@
   {
    "store": "Canada Weather Gear",
    "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-01",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-01-F.jpg?v=1794002862",
+   "url": "https://canadaweathergear.com/products/303-1530-60",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-60-F.jpg?v=1791482536",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
@@ -67,7 +64,8 @@
     "L",
     "M",
     "S",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -76,37 +74,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Italian Tuxedo Trouser",
-   "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "Wide Fit Trouser - Black Charcoal Stripe",
+   "Rey Everyday Derby Tobacco",
    "Hooded Zip-Up Vest - Black"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Italian Tuxedo Trouser",
+   "Italian Flannel Houndstooth Side Tab Trouser",
    "Rey Everyday Derby Tobacco",
    "Hooded Zip-Up Vest - Black"
   ],
   [
-   "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
-   "Italian Tuxedo Trouser",
+   "Two Tone Soft Polo Shirt - Grey",
+   "Wide Fit Trouser - Black Charcoal Stripe",
    "Rey Everyday Derby Tobacco",
-   "Hooded Zip-Up Vest - Black"
+   "Puffer Vest - Olive"
   ]
  ],
- "total_cad": 484.11,
- "was_total_cad": 1149.44,
- "saved_cad": 665.33,
- "note": "Colors: black + blue + navy.",
+ "total_cad": 392.61,
+ "was_total_cad": 827.24,
+ "saved_cad": 434.63,
+ "note": "Colors: black + bright + grey.",
  "history": [
-  {
-   "date": "2026-12-25",
-   "urls": [
-    "https://canadaweathergear.com/products/628-5230-40",
-    "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
-    "https://taftclothing.com/products/the-sterling-loafer-in-black-croc",
-    "https://canadaweathergear.com/products/303-1530-01"
-   ]
-  },
   {
    "date": "2026-12-26",
    "urls": [
@@ -150,6 +139,15 @@
     "https://toddsnyder.com/products/tuxedo-suit-pantnavy",
     "https://oliverspencer.co.uk/products/solovair-x-oliver-spencer-navy-suede-loafer",
     "https://canadaweathergear.com/products/303-1530-01"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "urls": [
+    "https://canadaweathergear.com/products/628-5233-50",
+    "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
+    "https://nisolo.com/products/rey-everyday-derby-tobacco",
+    "https://canadaweathergear.com/products/303-1530-60"
    ]
   }
  ]
