@@ -1,35 +1,37 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "budget_cad": 500,
  "items": [
   {
-   "store": "Canada Weather Gear",
-   "title": "Striped Sports Polo Shirt - Pink",
-   "url": "https://canadaweathergear.com/products/628-5233-50",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/file_da11e013-c9ba-4aa3-a5f2-9927f89fed82.jpg?v=1783495100",
-   "price_cad": 10.0,
-   "was_cad": 50.0,
-   "off_pct": 80,
+   "store": "Everlane",
+   "title": "Cotton Merino Sweater Polo | Black / Charcoal Rugby Stripe",
+   "url": "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-OCM-POLO-LS-BLKSTPE_M1.jpg?v=1795208027",
+   "price_cad": 172.5,
+   "was_cad": 245.64,
+   "off_pct": 30,
    "sizes": [
     "L",
     "M",
-    "XL"
+    "S",
+    "XL",
+    "XS",
+    "XXL"
    ],
    "final_sale": false,
    "kind": "top"
   },
   {
-   "store": "Folk",
-   "title": "Wide Fit Trouser - Black Charcoal Stripe",
-   "url": "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-   "image": "https://cdn.shopify.com/s/files/1/1010/6206/files/folk-wide-fit-trouser-black-stripe-flat-front.jpg?v=1782143021",
-   "price_cad": 216.0,
-   "was_cad": 315.0,
-   "off_pct": 31,
+   "store": "Everlane",
+   "title": "The Organic Cotton Slim-Fit Jean | Coffee Bean",
+   "url": "https://everlane.com/products/mens-organic-slim-fit-jean-coffee-bean",
+   "image": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/40b359c9_cf6b.jpg?v=1756954062",
+   "price_cad": 35.88,
+   "was_cad": 176.64,
+   "off_pct": 80,
    "sizes": [
-    "30",
-    "34",
-    "36"
+    "31",
+    "35"
    ],
    "final_sale": false,
    "kind": "bottom"
@@ -43,8 +45,10 @@
    "was_cad": 342.24,
    "off_pct": 60,
    "sizes": [
+    "10",
     "11",
     "11.5",
+    "13",
     "8",
     "8.5",
     "9"
@@ -54,9 +58,9 @@
   },
   {
    "store": "Canada Weather Gear",
-   "title": "Hooded Zip-Up Vest - Black",
-   "url": "https://canadaweathergear.com/products/303-1530-60",
-   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-1530-60-F.jpg?v=1791482536",
+   "title": "Zip-Up Vest - Black",
+   "url": "https://canadaweathergear.com/products/303-5356-01",
+   "image": "https://cdn.shopify.com/s/files/1/0116/0445/9616/files/303-5356-01-F.jpg?v=1790363119",
    "price_cad": 29.99,
    "was_cad": 120.0,
    "off_pct": 75,
@@ -64,8 +68,7 @@
     "L",
     "M",
     "S",
-    "XL",
-    "XXL"
+    "XL"
    ],
    "final_sale": false,
    "kind": "outerwear"
@@ -74,37 +77,28 @@
  "alternatives": [
   [
    "Striped Sports Polo Shirt - Blue",
-   "Wide Fit Trouser - Black Charcoal Stripe",
+   "Italian Flannel Tuxedo Trouser",
    "Rey Everyday Derby Tobacco",
-   "Hooded Zip-Up Vest - Black"
+   "Zip-Up Vest - Black"
   ],
   [
    "Camden T-Shirt - Navy Pocket Stripe",
-   "Italian Flannel Houndstooth Side Tab Trouser",
-   "Rey Everyday Derby Tobacco",
-   "Hooded Zip-Up Vest - Black"
+   "The Organic Cotton Slim-Fit Jean | Coffee Bean",
+   "Solovair x Oliver Spencer Penny Loafer Navy Suede",
+   "Zip-Up Vest - Black"
   ],
   [
-   "Two Tone Soft Polo Shirt - Grey",
-   "Wide Fit Trouser - Black Charcoal Stripe",
+   "Rib Knit Top - Navy / Brown Stripe",
+   "'90s Baggy Cargo Pant | Washed Black",
    "Rey Everyday Derby Tobacco",
-   "Puffer Vest - Olive"
+   "Zip-Up Vest - Black"
   ]
  ],
- "total_cad": 392.61,
- "was_total_cad": 827.24,
- "saved_cad": 434.63,
- "note": "Colors: black + bright + grey.",
+ "total_cad": 374.99,
+ "was_total_cad": 884.52,
+ "saved_cad": 509.53,
+ "note": "Colors: black + brown + grey.",
  "history": [
-  {
-   "date": "2026-12-26",
-   "urls": [
-    "https://canadaweathergear.com/products/635-4049-01",
-    "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
-    "https://taftclothing.com/products/the-sterling-loafer-in-brown-floral-suede",
-    "https://canadaweathergear.com/products/303-1530-60"
-   ]
-  },
   {
    "date": "2026-12-27",
    "urls": [
@@ -148,6 +142,15 @@
     "https://folkclothing.com/products/folk-wide-fit-trouser-black-charcoal-stripe",
     "https://nisolo.com/products/rey-everyday-derby-tobacco",
     "https://canadaweathergear.com/products/303-1530-60"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "urls": [
+    "https://everlane.com/products/m-swtr-ocm-polo-ls-blkstpe",
+    "https://everlane.com/products/mens-organic-slim-fit-jean-coffee-bean",
+    "https://nisolo.com/products/rey-everyday-derby-tobacco",
+    "https://canadaweathergear.com/products/303-5356-01"
    ]
   }
  ]
